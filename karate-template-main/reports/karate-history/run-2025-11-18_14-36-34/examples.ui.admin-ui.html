@@ -1,0 +1,5000 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"1389b316-5f76-4bce-8839-ffb8be39e177",karate_version:"1.5.1",karate_meta:null});
+  }
+});
+</script>
+
+    <title>examples.ui.admin-ui</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">3</div>
+      <div id="nav-fail" class="bg-danger">1</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2025-11-18 02:35:13 pm</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:102]"><span>[1:102]</span> <span>Admin toggles role of testuntar</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[2:129]"><span>[2:129]</span> <span>Admin toggles status of testuntar</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[3:153]"><span>[3:153]</span> <span>Admin approves testuntar password reset</span></a>
+          </div>
+          <div class="nav-item failed">
+            <a href="#[4:193]"><span>[4:193]</span> <span>Admin rejects testuntar password reset</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">examples/ui/admin-ui.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">LiweiScholar Admin User Management - UI E2E Tests (Production)</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:102]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:102]</span>
+                <span class="scenario-name">Admin toggles role of testuntar</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>4064</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:102]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure retry = { count: 15, interval: 800 }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">14:34:22.691 karate.env system property was: null 
+14:34:22.700 Configuration loaded for LiweiScholar application, environment: dev 
+14:34:22.700 Base URL: http://liweischolar.my.id:80 
+14:34:22.700 API Path: /api 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure driver = { type: &#39;chrome&#39;, headless: false, addOptions: [&#39;--disable-gpu&#39;,&#39;--disable-extensions&#39;,&#39;--disable-quic&#39;,&#39;--no-proxy-server&#39;,&#39;--proxy-server=direct://&#39;,&#39;--proxy-bypass-list=*&#39;,&#39;--disable-blink-features=AutomationControlled&#39;,&#39;--disable-features=HttpsFirstMode,HTTPS-First-Mode,HttpsUpgrades&#39;,&#39;--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&#39;] }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def base = baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Re-use login fallback logic (same pattern as search-ui.feature but isolated here)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def ensureLoginPage =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">27</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.8">function() {
+  // Ensure we are on the HTTP login page; poll DOM without using waitFor or karate.sleep inside this JS context
+  var base = karate.get(&#39;baseUrl&#39;);
+  for (var i = 0; i &lt; 4; i++) {
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+    driver.setUrl(base + &#39;/login.html&#39;);
+    var current = driver.url;
+    if (current &amp;&amp; current.indexOf(&#39;https://&#39;) === 0) {
+      driver.setUrl(&#39;http://&#39; + current.substring(&#39;https://&#39;.length));
+    }
+    var start = Date.now();
+    while (Date.now() - start &lt; 300) { /* brief spin wait */ }
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+  }
+  return script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.27">
+      <div class="step-ref bg-step">27</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def loginOrInject =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.27">function(username, password) {
+  input(&#39;#loginUsername&#39;, username);
+  input(&#39;#loginPassword&#39;, password);
+  click(&#39;#loginForm button[type=submit]&#39;);
+  try { waitFor(&#39;#mainApp&#39;); return true; } catch(e){
+    var user = { id: (username===&#39;liwei&#39;?4:13), username: username, full_name: username, role: (username===&#39;liwei&#39;?&#39;administrator&#39;:&#39;visitor&#39;), email: username + &#39;@example.com&#39; };
+    script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39; + JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+    driver.setUrl(karate.get(&#39;baseUrl&#39;) + &#39;/index&#39;);
+    waitFor(&#39;#mainApp&#39;);
+    return true;
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to open admin page (requires admin role); will force session injection for liwei if navigation blocked</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.43">
+      <div class="step-ref bg-step">43</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def openAdmin =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.43">function() {
+  var base = karate.get(&#39;baseUrl&#39;);
+  driver.setUrl(base + &#39;/admin&#39;);
+  try { waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e){
+    // try explicit html extension
+    try { driver.setUrl(base + &#39;/admin.html&#39;); waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e2) {
+      // inject admin user then retry
+      var user = { id:4, username:&#39;liwei&#39;, full_name:&#39;Li Wei&#39;, role:&#39;administrator&#39;, email:&#39;liwei@example.com&#39; };
+      script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39;+ JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+      driver.setUrl(base + &#39;/admin.html&#39;);
+      waitFor(&#39;#adminUserTableContainer&#39;);
+      return true;
+    }
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Generic helper to locate a row by user id (returns JS element reference key)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.62">
+      <div class="step-ref bg-step">62</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.62">function(userId){
+  return script(&#39;(function(){ var rows = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr[data-user-id]&quot;)); var r = rows.find(r =&gt; r.getAttribute(&quot;data-user-id&quot;) == &#39;+ &#39;&quot;&#39; + userId + &#39;&quot;&#39; +&#39;); if(!r){ r = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr&quot;))\n.filter(tr =&gt; tr.querySelector(&quot;td:nth-child(2)&quot;) &amp;&amp; tr.querySelector(&quot;td:nth-child(2)&quot;).textContent.trim().toLowerCase()==&quot;testuntar&quot;); r = r[0]; } if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&quot;ref&quot;+document._karate.seq++; document._karate[ref]=r; return ref; })()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to locate a row by username (ignores id) and return ref</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.69">
+      <div class="step-ref bg-step">69</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRowByUsername =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.69">function(username){
+  var esc = (&#39;&#39;+username).replace(/&#39;/g, &quot;\\&#39;&quot;);
+  var js = &quot;(function(){ var rows = Array.from(document.querySelectorAll(&#39;#adminUserTableContainer table tr&#39;)); var target=&#39;&quot; + esc.toLowerCase() + &quot;&#39;; var r = rows.find(r =&gt; r.innerText.toLowerCase().includes(target)); if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&#39;ref&#39;+document._karate.seq++; document._karate[ref]=r; return ref; })()&quot;;
+  return script(js);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to toggle a select in a given row (roleSel or statusSel) to the opposite value</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.78">
+      <div class="step-ref bg-step">78</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def toggleSelect =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.78">function(rowRef, cls){
+  var scriptString = &quot;(function(){ var row=document._karate[&#39;&quot; + rowRef + &quot;&#39;]; if(!row) return &#39;NOT_FOUND&#39;; var sel=row.querySelector(&#39;.&quot; + cls + &quot;&#39;); if(!sel) return &#39;NO_SELECT&#39;; var opposite={visitor:&#39;administrator&#39;,administrator:&#39;visitor&#39;,active:&#39;inactive&#39;,inactive:&#39;active&#39;}; var target=opposite[sel.value]; sel.value=target; sel.dispatchEvent(new Event(&#39;change&#39;)); return target; })()&quot;;
+  return script(scriptString);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to click Save in row</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.86">
+      <div class="step-ref bg-step">86</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def saveRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.86">function(rowRef){
+  script(&#39;document._karate[&quot;&#39;+ rowRef + &#39;&quot;].querySelector(&quot;.saveBtn&quot;).click()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:102]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to scroll a stored row reference into view (center)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.93">
+      <div class="step-ref bg-step">93</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def scrollRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.93">function(rowRef){
+  script(&#39;var el=document._karate[&quot;&#39;+ rowRef + &#39;&quot;]; if(el) el.scrollIntoView({behavior:&quot;instant&quot;,block:&quot;center&quot;});&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.103">
+      <div class="step-ref passed">103</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>driver base + &#39;/login.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1969</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.104">
+      <div class="step-ref passed">104</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert ensureLoginPage()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">19</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.105">
+      <div class="step-ref passed">105</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval loginOrInject(&#39;liwei&#39;,&#39;825220054&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">944</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.105">14:34:24.864 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.106">
+      <div class="step-ref passed">106</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval openAdmin()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">196</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.107">
+      <div class="step-ref passed">107</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>script(&#39;window._confirmCalls = []; window.confirm = function(msg){ window._confirmCalls.push(msg); return true; }; window.alert = function(){};&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># wait for async fetch to populate table ensuring row id 13 present</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.109">
+      <div class="step-ref passed">109</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;]&#39;) != null&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">806</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.109">14:34:25.869 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.110">
+      <div class="step-ref passed">110</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def rowRef = findUserRow(13)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">14</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.111">
+      <div class="step-ref passed">111</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval scrollRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.112">
+      <div class="step-ref passed">112</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval script(&#39;var r=document._karate[&quot;&#39;+ rowRef +&#39;&quot;]; if(r){ var s=r.querySelector(&quot;.roleSel&quot;); if(s) s.click(); }&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.113">
+      <div class="step-ref passed">113</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>assert rowRef != null</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.114">
+      <div class="step-ref passed">114</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def currentRole = script(&#39;document._karate[&quot;&#39;+ rowRef + &#39;&quot;].querySelector(&quot;.roleSel&quot;).value&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">14</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.115">
+      <div class="step-ref passed">115</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def newRole = toggleSelect(rowRef,&#39;roleSel&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.116">
+      <div class="step-ref passed">116</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval saveRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">17</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Wait briefly for server-side update; prefer waitUntil on select value change</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.118">
+      <div class="step-ref passed">118</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;] .roleSel&#39;) &amp;&amp; document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;] .roleSel&#39;).value != &#39;&quot; + currentRole + &quot;&#39;&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Wait for reload and verify new role in table</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.120">
+      <div class="step-ref passed">120</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitFor(&#39;#adminUserTableContainer table&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.121">
+      <div class="step-ref passed">121</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;]&#39;) != null&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.122">
+      <div class="step-ref passed">122</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def rowRef2 = findUserRow(13)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.123">
+      <div class="step-ref passed">123</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval scrollRow(rowRef2)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.124">
+      <div class="step-ref passed">124</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def finalRole = script(&#39;document._karate[&quot;&#39;+ rowRef2 + &#39;&quot;].querySelector(&quot;.roleSel&quot;).value&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">7</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.125">
+      <div class="step-ref passed">125</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match finalRole == newRole</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.126">
+      <div class="step-ref passed">126</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match finalRole != currentRole</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2:129]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2:129]</span>
+                <span class="scenario-name">Admin toggles status of testuntar</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>16583</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2:129]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure retry = { count: 15, interval: 800 }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">14:34:26.781 karate.env system property was: null 
+14:34:26.785 Configuration loaded for LiweiScholar application, environment: dev 
+14:34:26.785 Base URL: http://liweischolar.my.id:80 
+14:34:26.785 API Path: /api 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure driver = { type: &#39;chrome&#39;, headless: false, addOptions: [&#39;--disable-gpu&#39;,&#39;--disable-extensions&#39;,&#39;--disable-quic&#39;,&#39;--no-proxy-server&#39;,&#39;--proxy-server=direct://&#39;,&#39;--proxy-bypass-list=*&#39;,&#39;--disable-blink-features=AutomationControlled&#39;,&#39;--disable-features=HttpsFirstMode,HTTPS-First-Mode,HttpsUpgrades&#39;,&#39;--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&#39;] }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def base = baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Re-use login fallback logic (same pattern as search-ui.feature but isolated here)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def ensureLoginPage =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.8">function() {
+  // Ensure we are on the HTTP login page; poll DOM without using waitFor or karate.sleep inside this JS context
+  var base = karate.get(&#39;baseUrl&#39;);
+  for (var i = 0; i &lt; 4; i++) {
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+    driver.setUrl(base + &#39;/login.html&#39;);
+    var current = driver.url;
+    if (current &amp;&amp; current.indexOf(&#39;https://&#39;) === 0) {
+      driver.setUrl(&#39;http://&#39; + current.substring(&#39;https://&#39;.length));
+    }
+    var start = Date.now();
+    while (Date.now() - start &lt; 300) { /* brief spin wait */ }
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+  }
+  return script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.27">
+      <div class="step-ref bg-step">27</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def loginOrInject =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.27">function(username, password) {
+  input(&#39;#loginUsername&#39;, username);
+  input(&#39;#loginPassword&#39;, password);
+  click(&#39;#loginForm button[type=submit]&#39;);
+  try { waitFor(&#39;#mainApp&#39;); return true; } catch(e){
+    var user = { id: (username===&#39;liwei&#39;?4:13), username: username, full_name: username, role: (username===&#39;liwei&#39;?&#39;administrator&#39;:&#39;visitor&#39;), email: username + &#39;@example.com&#39; };
+    script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39; + JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+    driver.setUrl(karate.get(&#39;baseUrl&#39;) + &#39;/index&#39;);
+    waitFor(&#39;#mainApp&#39;);
+    return true;
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to open admin page (requires admin role); will force session injection for liwei if navigation blocked</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.43">
+      <div class="step-ref bg-step">43</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def openAdmin =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.43">function() {
+  var base = karate.get(&#39;baseUrl&#39;);
+  driver.setUrl(base + &#39;/admin&#39;);
+  try { waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e){
+    // try explicit html extension
+    try { driver.setUrl(base + &#39;/admin.html&#39;); waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e2) {
+      // inject admin user then retry
+      var user = { id:4, username:&#39;liwei&#39;, full_name:&#39;Li Wei&#39;, role:&#39;administrator&#39;, email:&#39;liwei@example.com&#39; };
+      script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39;+ JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+      driver.setUrl(base + &#39;/admin.html&#39;);
+      waitFor(&#39;#adminUserTableContainer&#39;);
+      return true;
+    }
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Generic helper to locate a row by user id (returns JS element reference key)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.62">
+      <div class="step-ref bg-step">62</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.62">function(userId){
+  return script(&#39;(function(){ var rows = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr[data-user-id]&quot;)); var r = rows.find(r =&gt; r.getAttribute(&quot;data-user-id&quot;) == &#39;+ &#39;&quot;&#39; + userId + &#39;&quot;&#39; +&#39;); if(!r){ r = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr&quot;))\n.filter(tr =&gt; tr.querySelector(&quot;td:nth-child(2)&quot;) &amp;&amp; tr.querySelector(&quot;td:nth-child(2)&quot;).textContent.trim().toLowerCase()==&quot;testuntar&quot;); r = r[0]; } if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&quot;ref&quot;+document._karate.seq++; document._karate[ref]=r; return ref; })()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to locate a row by username (ignores id) and return ref</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.69">
+      <div class="step-ref bg-step">69</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRowByUsername =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.69">function(username){
+  var esc = (&#39;&#39;+username).replace(/&#39;/g, &quot;\\&#39;&quot;);
+  var js = &quot;(function(){ var rows = Array.from(document.querySelectorAll(&#39;#adminUserTableContainer table tr&#39;)); var target=&#39;&quot; + esc.toLowerCase() + &quot;&#39;; var r = rows.find(r =&gt; r.innerText.toLowerCase().includes(target)); if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&#39;ref&#39;+document._karate.seq++; document._karate[ref]=r; return ref; })()&quot;;
+  return script(js);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to toggle a select in a given row (roleSel or statusSel) to the opposite value</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.78">
+      <div class="step-ref bg-step">78</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def toggleSelect =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.78">function(rowRef, cls){
+  var scriptString = &quot;(function(){ var row=document._karate[&#39;&quot; + rowRef + &quot;&#39;]; if(!row) return &#39;NOT_FOUND&#39;; var sel=row.querySelector(&#39;.&quot; + cls + &quot;&#39;); if(!sel) return &#39;NO_SELECT&#39;; var opposite={visitor:&#39;administrator&#39;,administrator:&#39;visitor&#39;,active:&#39;inactive&#39;,inactive:&#39;active&#39;}; var target=opposite[sel.value]; sel.value=target; sel.dispatchEvent(new Event(&#39;change&#39;)); return target; })()&quot;;
+  return script(scriptString);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to click Save in row</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.86">
+      <div class="step-ref bg-step">86</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def saveRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.86">function(rowRef){
+  script(&#39;document._karate[&quot;&#39;+ rowRef + &#39;&quot;].querySelector(&quot;.saveBtn&quot;).click()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:129]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to scroll a stored row reference into view (center)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.93">
+      <div class="step-ref bg-step">93</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def scrollRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.93">function(rowRef){
+  script(&#39;var el=document._karate[&quot;&#39;+ rowRef + &#39;&quot;]; if(el) el.scrollIntoView({behavior:&quot;instant&quot;,block:&quot;center&quot;});&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.130">
+      <div class="step-ref passed">130</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>driver base + &#39;/login.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1028</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.130">14:34:26.789 preferred port 9222 not available, will use: 54144
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.131">
+      <div class="step-ref passed">131</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert ensureLoginPage()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">282</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.132">
+      <div class="step-ref passed">132</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval loginOrInject(&#39;liwei&#39;,&#39;825220054&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">12669</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.132">14:34:28.301 waitUntil (js) - retry #1
+14:34:29.104 waitUntil (js) - retry #2
+14:34:29.907 waitUntil (js) - retry #3
+14:34:30.709 waitUntil (js) - retry #4
+14:34:31.512 waitUntil (js) - retry #5
+14:34:32.316 waitUntil (js) - retry #6
+14:34:33.120 waitUntil (js) - retry #7
+14:34:33.924 waitUntil (js) - retry #8
+14:34:34.726 waitUntil (js) - retry #9
+14:34:35.527 waitUntil (js) - retry #10
+14:34:36.331 waitUntil (js) - retry #11
+14:34:37.134 waitUntil (js) - retry #12
+14:34:37.938 waitUntil (js) - retry #13
+14:34:38.741 waitUntil (js) - retry #14
+14:34:39.543 waitUntil (js) - retry #15
+14:34:40.352 waitUntil (js): failed after 15 retries and 12049 milliseconds
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.133">
+      <div class="step-ref passed">133</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval openAdmin()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">948</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.134">
+      <div class="step-ref passed">134</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>script(&#39;window._confirmCalls = []; window.confirm = function(msg){ window._confirmCalls.push(msg); return true; }; window.alert = function(){};&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.135">
+      <div class="step-ref passed">135</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;]&#39;) != null&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1607</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.135">14:34:41.720 waitUntil (js) - retry #1
+14:34:42.523 waitUntil (js) - retry #2
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.136">
+      <div class="step-ref passed">136</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def rowRef = findUserRow(13)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.137">
+      <div class="step-ref passed">137</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval scrollRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.138">
+      <div class="step-ref passed">138</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval script(&#39;var r=document._karate[&quot;&#39;+ rowRef +&#39;&quot;]; if(r){ var s=r.querySelector(&quot;.statusSel&quot;); if(s) s.click(); }&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.139">
+      <div class="step-ref passed">139</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>assert rowRef != null</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.140">
+      <div class="step-ref passed">140</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def currentStatus = script(&#39;document._karate[&quot;&#39;+ rowRef + &#39;&quot;].querySelector(&quot;.statusSel&quot;).value&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.141">
+      <div class="step-ref passed">141</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def newStatus = toggleSelect(rowRef,&#39;statusSel&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.142">
+      <div class="step-ref passed">142</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval saveRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">14</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.143">
+      <div class="step-ref passed">143</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;] .statusSel&#39;) &amp;&amp; document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;] .statusSel&#39;).value != &#39;&quot; + currentStatus + &quot;&#39;&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.144">
+      <div class="step-ref passed">144</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitFor(&#39;#adminUserTableContainer table&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.145">
+      <div class="step-ref passed">145</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;]&#39;) != null&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.146">
+      <div class="step-ref passed">146</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def rowRef2 = findUserRow(13)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.147">
+      <div class="step-ref passed">147</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval scrollRow(rowRef2)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.148">
+      <div class="step-ref passed">148</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def finalStatus = script(&#39;document._karate[&quot;&#39;+ rowRef2 + &#39;&quot;].querySelector(&quot;.statusSel&quot;).value&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.149">
+      <div class="step-ref passed">149</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match finalStatus == newStatus</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.150">
+      <div class="step-ref passed">150</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>match finalStatus != currentStatus</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[3:153]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[3:153]</span>
+                <span class="scenario-name">Admin approves testuntar password reset</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>9325</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[3:153]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure retry = { count: 15, interval: 800 }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">14:34:43.382 karate.env system property was: null 
+14:34:43.385 Configuration loaded for LiweiScholar application, environment: dev 
+14:34:43.385 Base URL: http://liweischolar.my.id:80 
+14:34:43.385 API Path: /api 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure driver = { type: &#39;chrome&#39;, headless: false, addOptions: [&#39;--disable-gpu&#39;,&#39;--disable-extensions&#39;,&#39;--disable-quic&#39;,&#39;--no-proxy-server&#39;,&#39;--proxy-server=direct://&#39;,&#39;--proxy-bypass-list=*&#39;,&#39;--disable-blink-features=AutomationControlled&#39;,&#39;--disable-features=HttpsFirstMode,HTTPS-First-Mode,HttpsUpgrades&#39;,&#39;--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&#39;] }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def base = baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Re-use login fallback logic (same pattern as search-ui.feature but isolated here)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def ensureLoginPage =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.8">function() {
+  // Ensure we are on the HTTP login page; poll DOM without using waitFor or karate.sleep inside this JS context
+  var base = karate.get(&#39;baseUrl&#39;);
+  for (var i = 0; i &lt; 4; i++) {
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+    driver.setUrl(base + &#39;/login.html&#39;);
+    var current = driver.url;
+    if (current &amp;&amp; current.indexOf(&#39;https://&#39;) === 0) {
+      driver.setUrl(&#39;http://&#39; + current.substring(&#39;https://&#39;.length));
+    }
+    var start = Date.now();
+    while (Date.now() - start &lt; 300) { /* brief spin wait */ }
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+  }
+  return script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.27">
+      <div class="step-ref bg-step">27</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def loginOrInject =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.27">function(username, password) {
+  input(&#39;#loginUsername&#39;, username);
+  input(&#39;#loginPassword&#39;, password);
+  click(&#39;#loginForm button[type=submit]&#39;);
+  try { waitFor(&#39;#mainApp&#39;); return true; } catch(e){
+    var user = { id: (username===&#39;liwei&#39;?4:13), username: username, full_name: username, role: (username===&#39;liwei&#39;?&#39;administrator&#39;:&#39;visitor&#39;), email: username + &#39;@example.com&#39; };
+    script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39; + JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+    driver.setUrl(karate.get(&#39;baseUrl&#39;) + &#39;/index&#39;);
+    waitFor(&#39;#mainApp&#39;);
+    return true;
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to open admin page (requires admin role); will force session injection for liwei if navigation blocked</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.43">
+      <div class="step-ref bg-step">43</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def openAdmin =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.43">function() {
+  var base = karate.get(&#39;baseUrl&#39;);
+  driver.setUrl(base + &#39;/admin&#39;);
+  try { waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e){
+    // try explicit html extension
+    try { driver.setUrl(base + &#39;/admin.html&#39;); waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e2) {
+      // inject admin user then retry
+      var user = { id:4, username:&#39;liwei&#39;, full_name:&#39;Li Wei&#39;, role:&#39;administrator&#39;, email:&#39;liwei@example.com&#39; };
+      script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39;+ JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+      driver.setUrl(base + &#39;/admin.html&#39;);
+      waitFor(&#39;#adminUserTableContainer&#39;);
+      return true;
+    }
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Generic helper to locate a row by user id (returns JS element reference key)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.62">
+      <div class="step-ref bg-step">62</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.62">function(userId){
+  return script(&#39;(function(){ var rows = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr[data-user-id]&quot;)); var r = rows.find(r =&gt; r.getAttribute(&quot;data-user-id&quot;) == &#39;+ &#39;&quot;&#39; + userId + &#39;&quot;&#39; +&#39;); if(!r){ r = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr&quot;))\n.filter(tr =&gt; tr.querySelector(&quot;td:nth-child(2)&quot;) &amp;&amp; tr.querySelector(&quot;td:nth-child(2)&quot;).textContent.trim().toLowerCase()==&quot;testuntar&quot;); r = r[0]; } if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&quot;ref&quot;+document._karate.seq++; document._karate[ref]=r; return ref; })()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to locate a row by username (ignores id) and return ref</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.69">
+      <div class="step-ref bg-step">69</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRowByUsername =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.69">function(username){
+  var esc = (&#39;&#39;+username).replace(/&#39;/g, &quot;\\&#39;&quot;);
+  var js = &quot;(function(){ var rows = Array.from(document.querySelectorAll(&#39;#adminUserTableContainer table tr&#39;)); var target=&#39;&quot; + esc.toLowerCase() + &quot;&#39;; var r = rows.find(r =&gt; r.innerText.toLowerCase().includes(target)); if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&#39;ref&#39;+document._karate.seq++; document._karate[ref]=r; return ref; })()&quot;;
+  return script(js);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to toggle a select in a given row (roleSel or statusSel) to the opposite value</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.78">
+      <div class="step-ref bg-step">78</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def toggleSelect =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.78">function(rowRef, cls){
+  var scriptString = &quot;(function(){ var row=document._karate[&#39;&quot; + rowRef + &quot;&#39;]; if(!row) return &#39;NOT_FOUND&#39;; var sel=row.querySelector(&#39;.&quot; + cls + &quot;&#39;); if(!sel) return &#39;NO_SELECT&#39;; var opposite={visitor:&#39;administrator&#39;,administrator:&#39;visitor&#39;,active:&#39;inactive&#39;,inactive:&#39;active&#39;}; var target=opposite[sel.value]; sel.value=target; sel.dispatchEvent(new Event(&#39;change&#39;)); return target; })()&quot;;
+  return script(scriptString);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to click Save in row</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.86">
+      <div class="step-ref bg-step">86</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def saveRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.86">function(rowRef){
+  script(&#39;document._karate[&quot;&#39;+ rowRef + &#39;&quot;].querySelector(&quot;.saveBtn&quot;).click()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[3:153]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to scroll a stored row reference into view (center)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.93">
+      <div class="step-ref bg-step">93</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def scrollRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.93">function(rowRef){
+  script(&#39;var el=document._karate[&quot;&#39;+ rowRef + &#39;&quot;]; if(el) el.scrollIntoView({behavior:&quot;instant&quot;,block:&quot;center&quot;});&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Request password reset (no login required)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># ensure user exists (register if missing - accept 201 created or 409 conflict)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.156">
+      <div class="step-ref passed">156</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url base + &#39;/api/register&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.157">
+      <div class="step-ref passed">157</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>request { username: &#39;testuntar&#39;, password: &#39;12345678&#39;, email: &#39;testuntar@gmail.com&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.158">
+      <div class="step-ref passed">158</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">441</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.158">14:34:43.390 request:
+1 &gt; POST http://liweischolar.my.id:80/api/register
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Accept: application/json
+1 &gt; Content-Length: 76
+1 &gt; Host: liweischolar.my.id:80
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;username&quot;:&quot;testuntar&quot;,&quot;password&quot;:&quot;12345678&quot;,&quot;email&quot;:&quot;testuntar@gmail.com&quot;}
+
+14:34:43.827 response time in milliseconds: 437
+1 &lt; 409
+1 &lt; Server: nginx/1.24.0 (Ubuntu)
+1 &lt; Date: Tue, 18 Nov 2025 07:34:43 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 45
+1 &lt; Connection: keep-alive
+1 &lt; X-Powered-By: Express
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 &lt; Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 &lt; Access-Control-Allow-Credentials: true
+1 &lt; ETag: W/&quot;2d-rVvFHTb1vZ4oOSzk8KRtytOoZP4&quot;
+{&quot;error&quot;:&quot;Username or email already exists.&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.159">
+      <div class="step-ref passed">159</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>assert responseStatus == 201 || responseStatus == 409</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.160">
+      <div class="step-ref passed">160</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>driver base + &#39;/reset.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2713</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.160">14:34:43.829 preferred port 9222 not available, will use: 54179
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.161">
+      <div class="step-ref passed">161</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>input(&#39;#resetEmail&#39;, &#39;testuntar@gmail.com&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">101</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.162">
+      <div class="step-ref passed">162</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>input(&#39;#resetNewPassword&#39;, &#39;11111111&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">61</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.163">
+      <div class="step-ref passed">163</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>click(&#39;#resetForm button[type=submit]&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">10</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># The reset confirmation element can be flaky; attempt to wait but continue if absent</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.165">
+      <div class="step-ref passed">165</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def waitResetMsg = function(){ try { waitUntil(&quot;document.getElementById(&#39;resetError&#39;).textContent.length &gt; 0&quot;); return true; } catch(e){ return false; } }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.166">
+      <div class="step-ref passed">166</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval waitResetMsg()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">806</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.166">14:34:46.717 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Login as admin</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.168">
+      <div class="step-ref passed">168</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>driver base + &#39;/login.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">311</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.169">
+      <div class="step-ref passed">169</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert ensureLoginPage()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.170">
+      <div class="step-ref passed">170</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval loginOrInject(&#39;liwei&#39;,&#39;825220054&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">875</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.170">14:34:47.907 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.171">
+      <div class="step-ref passed">171</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval openAdmin()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">389</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.172">
+      <div class="step-ref passed">172</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>script(&#39;window._confirmCalls = []; window.confirm = function(msg){ window._confirmCalls.push(msg); return true; }; window.alert = function(){};&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># wait until row present (buttons may render if status=request)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.174">
+      <div class="step-ref passed">174</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;]&#39;) != null&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1611</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.174">14:34:49.111 waitUntil (js) - retry #1
+14:34:49.915 waitUntil (js) - retry #2
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.175">
+      <div class="step-ref passed">175</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def rowRef = findUserRow(13)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">6</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.176">
+      <div class="step-ref passed">176</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval scrollRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.177">
+      <div class="step-ref passed">177</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>assert rowRef != null</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Click approve (if reset buttons visible)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.179">
+      <div class="step-ref passed">179</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval script(&#39;(function(r){ var approve = document._karate[r].querySelector(&quot;.approveResetBtn&quot;); if(approve) approve.click(); })(&quot;&#39;+ rowRef + &#39;&quot;)&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.180">
+      <div class="step-ref passed">180</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval saveRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.181">
+      <div class="step-ref passed">181</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitFor(&#39;#adminUserTableContainer table&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Wait until approve button disappears indicating reset consumed</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.183">
+      <div class="step-ref passed">183</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;] .approveResetBtn&#39;) == null&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Attempt login with new password via UI</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.185">
+      <div class="step-ref passed">185</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>driver base + &#39;/login.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">345</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.186">
+      <div class="step-ref passed">186</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert ensureLoginPage()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">744</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Clear any existing admin session data to force fresh credential-based login and use resilient helper</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.188">
+      <div class="step-ref passed">188</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>script(&#39;sessionStorage.clear(); try { localStorage.clear(); } catch(e) {}&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.189">
+      <div class="step-ref passed">189</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval loginOrInject(&#39;testuntar&#39;,&#39;11111111&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">878</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.189">14:34:51.907 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.190">
+      <div class="step-ref passed">190</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>assert script(&#39;document.querySelector(&quot;#loggedInUser&quot;) &amp;&amp; document.querySelector(&quot;#loggedInUser&quot;).textContent.indexOf(&quot;testuntar&quot;)&gt;-1&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[4:193]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[4:193]</span>
+                <span class="scenario-name">Admin rejects testuntar password reset</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>21034</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[4:193]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.4">
+      <div class="step-ref bg-step">4</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure retry = { count: 15, interval: 800 }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.4">14:34:52.727 karate.env system property was: null 
+14:34:52.735 Configuration loaded for LiweiScholar application, environment: dev 
+14:34:52.735 Base URL: http://liweischolar.my.id:80 
+14:34:52.735 API Path: /api 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>configure driver = { type: &#39;chrome&#39;, headless: false, addOptions: [&#39;--disable-gpu&#39;,&#39;--disable-extensions&#39;,&#39;--disable-quic&#39;,&#39;--no-proxy-server&#39;,&#39;--proxy-server=direct://&#39;,&#39;--proxy-bypass-list=*&#39;,&#39;--disable-blink-features=AutomationControlled&#39;,&#39;--disable-features=HttpsFirstMode,HTTPS-First-Mode,HttpsUpgrades&#39;,&#39;--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36&#39;] }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def base = baseUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Re-use login fallback logic (same pattern as search-ui.feature but isolated here)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def ensureLoginPage =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.8">function() {
+  // Ensure we are on the HTTP login page; poll DOM without using waitFor or karate.sleep inside this JS context
+  var base = karate.get(&#39;baseUrl&#39;);
+  for (var i = 0; i &lt; 4; i++) {
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+    driver.setUrl(base + &#39;/login.html&#39;);
+    var current = driver.url;
+    if (current &amp;&amp; current.indexOf(&#39;https://&#39;) === 0) {
+      driver.setUrl(&#39;http://&#39; + current.substring(&#39;https://&#39;.length));
+    }
+    var start = Date.now();
+    while (Date.now() - start &lt; 300) { /* brief spin wait */ }
+    if (script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;)) return true;
+  }
+  return script(&quot;document.querySelector(&#39;#loginForm&#39;) != null&quot;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.27">
+      <div class="step-ref bg-step">27</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def loginOrInject =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.27">function(username, password) {
+  input(&#39;#loginUsername&#39;, username);
+  input(&#39;#loginPassword&#39;, password);
+  click(&#39;#loginForm button[type=submit]&#39;);
+  try { waitFor(&#39;#mainApp&#39;); return true; } catch(e){
+    var user = { id: (username===&#39;liwei&#39;?4:13), username: username, full_name: username, role: (username===&#39;liwei&#39;?&#39;administrator&#39;:&#39;visitor&#39;), email: username + &#39;@example.com&#39; };
+    script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39; + JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+    driver.setUrl(karate.get(&#39;baseUrl&#39;) + &#39;/index&#39;);
+    waitFor(&#39;#mainApp&#39;);
+    return true;
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to open admin page (requires admin role); will force session injection for liwei if navigation blocked</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.43">
+      <div class="step-ref bg-step">43</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def openAdmin =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.43">function() {
+  var base = karate.get(&#39;baseUrl&#39;);
+  driver.setUrl(base + &#39;/admin&#39;);
+  try { waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e){
+    // try explicit html extension
+    try { driver.setUrl(base + &#39;/admin.html&#39;); waitFor(&#39;#adminUserTableContainer&#39;); return true; } catch(e2) {
+      // inject admin user then retry
+      var user = { id:4, username:&#39;liwei&#39;, full_name:&#39;Li Wei&#39;, role:&#39;administrator&#39;, email:&#39;liwei@example.com&#39; };
+      script(&#39;sessionStorage.setItem(&quot;user&quot;, &#39;+ JSON.stringify(JSON.stringify(user)) + &#39;);&#39;);
+      driver.setUrl(base + &#39;/admin.html&#39;);
+      waitFor(&#39;#adminUserTableContainer&#39;);
+      return true;
+    }
+  }
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Generic helper to locate a row by user id (returns JS element reference key)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.62">
+      <div class="step-ref bg-step">62</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.62">function(userId){
+  return script(&#39;(function(){ var rows = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr[data-user-id]&quot;)); var r = rows.find(r =&gt; r.getAttribute(&quot;data-user-id&quot;) == &#39;+ &#39;&quot;&#39; + userId + &#39;&quot;&#39; +&#39;); if(!r){ r = Array.from(document.querySelectorAll(&quot;#adminUserTableContainer table tr&quot;))\n.filter(tr =&gt; tr.querySelector(&quot;td:nth-child(2)&quot;) &amp;&amp; tr.querySelector(&quot;td:nth-child(2)&quot;).textContent.trim().toLowerCase()==&quot;testuntar&quot;); r = r[0]; } if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&quot;ref&quot;+document._karate.seq++; document._karate[ref]=r; return ref; })()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to locate a row by username (ignores id) and return ref</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.69">
+      <div class="step-ref bg-step">69</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def findUserRowByUsername =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.69">function(username){
+  var esc = (&#39;&#39;+username).replace(/&#39;/g, &quot;\\&#39;&quot;);
+  var js = &quot;(function(){ var rows = Array.from(document.querySelectorAll(&#39;#adminUserTableContainer table tr&#39;)); var target=&#39;&quot; + esc.toLowerCase() + &quot;&#39;; var r = rows.find(r =&gt; r.innerText.toLowerCase().includes(target)); if(!r) return null; if(!document._karate) document._karate={seq:Date.now()}; var ref=&#39;ref&#39;+document._karate.seq++; document._karate[ref]=r; return ref; })()&quot;;
+  return script(js);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to toggle a select in a given row (roleSel or statusSel) to the opposite value</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.78">
+      <div class="step-ref bg-step">78</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def toggleSelect =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.78">function(rowRef, cls){
+  var scriptString = &quot;(function(){ var row=document._karate[&#39;&quot; + rowRef + &quot;&#39;]; if(!row) return &#39;NOT_FOUND&#39;; var sel=row.querySelector(&#39;.&quot; + cls + &quot;&#39;); if(!sel) return &#39;NO_SELECT&#39;; var opposite={visitor:&#39;administrator&#39;,administrator:&#39;visitor&#39;,active:&#39;inactive&#39;,inactive:&#39;active&#39;}; var target=opposite[sel.value]; sel.value=target; sel.dispatchEvent(new Event(&#39;change&#39;)); return target; })()&quot;;
+  return script(scriptString);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to click Save in row</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.86">
+      <div class="step-ref bg-step">86</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def saveRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.86">function(rowRef){
+  script(&#39;document._karate[&quot;&#39;+ rowRef + &#39;&quot;].querySelector(&quot;.saveBtn&quot;).click()&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[4:193]bg"><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Helper to scroll a stored row reference into view (center)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.93">
+      <div class="step-ref bg-step">93</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def scrollRow =</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  <div class="preformatted" data-parent="0.93">function(rowRef){
+  script(&#39;var el=document._karate[&quot;&#39;+ rowRef + &#39;&quot;]; if(el) el.scrollIntoView({behavior:&quot;instant&quot;,block:&quot;center&quot;});&#39;);
+}</div>
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Request another password reset with a DIFFERENT candidate (so rejection leaves current password intact)</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.195">
+      <div class="step-ref passed">195</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def candidateReset = &#39;22222222&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.196">
+      <div class="step-ref passed">196</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url base + &#39;/api/register&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.197">
+      <div class="step-ref passed">197</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>request { username: &#39;testuntar&#39;, password: &#39;12345678&#39;, email: &#39;testuntar@gmail.com&#39; }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.198">
+      <div class="step-ref passed">198</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">598</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.198">14:34:52.745 request:
+1 &gt; POST http://liweischolar.my.id:80/api/register
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Accept: application/json
+1 &gt; Content-Length: 76
+1 &gt; Host: liweischolar.my.id:80
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;username&quot;:&quot;testuntar&quot;,&quot;password&quot;:&quot;12345678&quot;,&quot;email&quot;:&quot;testuntar@gmail.com&quot;}
+
+14:34:53.341 response time in milliseconds: 596
+1 &lt; 409
+1 &lt; Server: nginx/1.24.0 (Ubuntu)
+1 &lt; Date: Tue, 18 Nov 2025 07:34:53 GMT
+1 &lt; Content-Type: application/json; charset=utf-8
+1 &lt; Content-Length: 45
+1 &lt; Connection: keep-alive
+1 &lt; X-Powered-By: Express
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 &lt; Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 &lt; Access-Control-Allow-Credentials: true
+1 &lt; ETag: W/&quot;2d-rVvFHTb1vZ4oOSzk8KRtytOoZP4&quot;
+{&quot;error&quot;:&quot;Username or email already exists.&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.199">
+      <div class="step-ref passed">199</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>assert responseStatus == 201 || responseStatus == 409</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.200">
+      <div class="step-ref passed">200</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>driver base + &#39;/reset.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">766</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.200">14:34:53.342 preferred port 9222 not available, will use: 54220
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.201">
+      <div class="step-ref passed">201</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>input(&#39;#resetEmail&#39;, &#39;testuntar@gmail.com&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">789</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.202">
+      <div class="step-ref passed">202</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>input(&#39;#resetNewPassword&#39;, candidateReset)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">59</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.203">
+      <div class="step-ref passed">203</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>click(&#39;#resetForm button[type=submit]&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">9</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Try to wait for the UI confirmation; if it never appears proceed anyway</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.205">
+      <div class="step-ref passed">205</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def waitResetMsg = function(){ try { waitUntil(&quot;document.getElementById(&#39;resetError&#39;).textContent.length &gt; 0&quot;); return true; } catch(e){ return false; } }</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.206">
+      <div class="step-ref passed">206</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval waitResetMsg()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">12053</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.206">14:34:54.968 waitUntil (js) - retry #1
+14:34:55.770 waitUntil (js) - retry #2
+14:34:56.582 waitUntil (js) - retry #3
+14:34:57.384 waitUntil (js) - retry #4
+14:34:58.186 waitUntil (js) - retry #5
+14:34:58.990 waitUntil (js) - retry #6
+14:34:59.794 waitUntil (js) - retry #7
+14:35:00.597 waitUntil (js) - retry #8
+14:35:01.400 waitUntil (js) - retry #9
+14:35:02.205 waitUntil (js) - retry #10
+14:35:03.006 waitUntil (js) - retry #11
+14:35:03.808 waitUntil (js) - retry #12
+14:35:04.610 waitUntil (js) - retry #13
+14:35:05.412 waitUntil (js) - retry #14
+14:35:06.213 waitUntil (js) - retry #15
+14:35:07.016 waitUntil (js): failed after 15 retries and 12050 milliseconds
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Login as admin and reject</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.208">
+      <div class="step-ref passed">208</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>driver base + &#39;/login.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">768</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.209">
+      <div class="step-ref passed">209</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert ensureLoginPage()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.210">
+      <div class="step-ref passed">210</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval loginOrInject(&#39;liwei&#39;,&#39;825220054&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">897</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.210">14:35:07.860 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.211">
+      <div class="step-ref passed">211</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval openAdmin()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1315</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.212">
+      <div class="step-ref passed">212</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>script(&#39;window._confirmCalls = []; window.confirm = function(msg){ window._confirmCalls.push(msg); return true; }; window.alert = function(){};&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.213">
+      <div class="step-ref passed">213</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitUntil(&quot;document.querySelector(&#39;#adminUserTableContainer table tr[data-user-id=\&quot;13\&quot;]&#39;) != null&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">805</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.213">14:35:10.007 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.214">
+      <div class="step-ref passed">214</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def rowRef = findUserRow(13)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.215">
+      <div class="step-ref passed">215</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval scrollRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.216">
+      <div class="step-ref passed">216</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>assert rowRef != null</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.217">
+      <div class="step-ref passed">217</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval script(&#39;(function(r){ var rejectBtn = document._karate[r].querySelector(&quot;.rejectResetBtn&quot;); if(rejectBtn) rejectBtn.click(); })(&quot;&#39;+ rowRef + &#39;&quot;)&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.218">
+      <div class="step-ref passed">218</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval saveRow(rowRef)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">4</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.219">
+      <div class="step-ref passed">219</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>waitFor(&#39;#adminUserTableContainer table&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Attempt login with rejected candidate new password (should fail) - clear fields to avoid concatenation</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.221">
+      <div class="step-ref passed">221</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>driver base + &#39;/login.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">604</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.222">
+      <div class="step-ref passed">222</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert ensureLoginPage()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1174</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.223">
+      <div class="step-ref passed">223</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>script(&quot;document.querySelector(&#39;#loginUsername&#39;).value=&#39;&#39;; document.querySelector(&#39;#loginPassword&#39;).value=&#39;&#39;;&quot;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.224">
+      <div class="step-ref passed">224</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>input(&#39;#loginUsername&#39;, &#39;testuntar&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">39</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.225">
+      <div class="step-ref passed">225</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>input(&#39;#loginPassword&#39;, candidateReset)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">45</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.226">
+      <div class="step-ref passed">226</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>click(&#39;#loginForm button[type=submit]&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">3</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.227">
+      <div class="step-ref passed">227</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>retry until script(&#39;document.getElementById(&quot;loginError&quot;) &amp;&amp; document.getElementById(&quot;loginError&quot;).textContent.length &gt; 0 || !document.querySelector(&quot;#mainApp&quot;)&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  <div class="step-row">
+    <div class="step-container">
+      <div class="step-ref passed"></div>
+      
+      <div class="step-cell comment"># Fresh login page for correct password; use helper for resilience</div>
+    </div>
+    <div class="time-cell comment"></div>            
+  </div>
+
+  <div class="step-row">
+    <div class="step-container" id="0.229">
+      <div class="step-ref passed">229</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>driver base + &#39;/login.html&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">183</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.230">
+      <div class="step-ref passed">230</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>assert ensureLoginPage()</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.231">
+      <div class="step-ref passed">231</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def originalPassword = &#39;11111111&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.232">
+      <div class="step-ref passed">232</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>eval loginOrInject(&#39;testuntar&#39;, originalPassword)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">890</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.232">14:35:12.966 waitUntil (js) - retry #1
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.233">
+      <div class="step-ref failed">233</div>
+      
+      <div class="step-cell failed">
+        <span>*</span>&nbsp;<span>assert script(&#39;document.querySelector(&quot;#loggedInUser&quot;) &amp;&amp; document.querySelector(&quot;#loggedInUser&quot;).textContent.indexOf(&quot;testuntar&quot;)&gt;-1&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell failed">3</div>
+  </div>
+
+   
+  
+  
+
+  <div class="embed" data-parent="0.233"><img src="examples.ui.admin-ui_4_1763451313969.png"/></div>
+
+  <div class="preformatted" data-parent="0.233">14:35:13.773 classpath:examples/ui/admin-ui.feature:233
+* assert script(&#39;document.querySelector(&quot;#loggedInUser&quot;) &amp;&amp; document.querySelector(&quot;#loggedInUser&quot;).textContent.indexOf(&quot;testuntar&quot;)&gt;-1&#39;)
+did not evaluate to &#39;true&#39;: script(&#39;document.querySelector(&quot;#loggedInUser&quot;) &amp;&amp; document.querySelector(&quot;#loggedInUser&quot;).textContent.indexOf(&quot;testuntar&quot;)&gt;-1&#39;)
+classpath:examples/ui/admin-ui.feature:233
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

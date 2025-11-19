@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="examples.loginwei.LoginApiTestRunner" time="1.539" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\test-classes;C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\classes;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-junit5\1.5.1\karate-junit5-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-core\1.5.1\karate-core-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\I01403.LIWEI\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\com\linecorp\armeria\armeria\1.31.3\armeria-1.31.3.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.1\jackson-core-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.1\jackson-annotations-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.1\jackson-databind-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.1\jackson-datatype-jdk8-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.1\jackson-datatype-jsr310-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-core\1.13.6\micrometer-core-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-commons\1.13.6\micrometer-commons-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-observation\1.13.6\micrometer-observation-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.2\HdrHistogram-2.2.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport\4.1.115.Final\netty-transport-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-common\4.1.115.Final\netty-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-buffer\4.1.115.Final\netty-buffer-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver\4.1.115.Final\netty-resolver-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-haproxy\4.1.115.Final\netty-codec-haproxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec\4.1.115.Final\netty-codec-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http2\4.1.115.Final\netty-codec-http2-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler\4.1.115.Final\netty-handler-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http\4.1.115.Final\netty-codec-http-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns\4.1.115.Final\netty-resolver-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-dns\4.1.115.Final\netty-codec-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\I01403.LIWEI\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler-proxy\4.1.115.Final\netty-handler-proxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-socks\4.1.115.Final\netty-codec-socks-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.115.Final\netty-transport-classes-epoll-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.115.Final\netty-transport-classes-kqueue-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.115.Final\netty-resolver-dns-classes-macos-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-classes\2.0.69.Final\netty-tcnative-classes-2.0.69.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-windows-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.17.0\brotli4j-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\service\1.17.0\service-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.17.0\native-windows-x86_64-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\I01403.LIWEI\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\I01403.LIWEI\.m2\repository\de\siegmar\fastcsv\3.4.0\fastcsv-3.4.0.jar;C:\Users\I01403.LIWEI\.m2\repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\classgraph\classgraph\4.8.179\classgraph-4.8.179.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ID"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+    <property name="sun.java.command" value="C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire7813585043208240317\surefirebooter-20251118175219178_3.jar C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire7813585043208240317 2025-11-18T17-52-18_900-jvmRun1 surefire-20251118175219178_1tmp surefire_0-20251118175219178_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\test-classes;C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\classes;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-junit5\1.5.1\karate-junit5-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-core\1.5.1\karate-core-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\I01403.LIWEI\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\com\linecorp\armeria\armeria\1.31.3\armeria-1.31.3.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.1\jackson-core-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.1\jackson-annotations-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.1\jackson-databind-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.1\jackson-datatype-jdk8-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.1\jackson-datatype-jsr310-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-core\1.13.6\micrometer-core-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-commons\1.13.6\micrometer-commons-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-observation\1.13.6\micrometer-observation-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.2\HdrHistogram-2.2.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport\4.1.115.Final\netty-transport-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-common\4.1.115.Final\netty-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-buffer\4.1.115.Final\netty-buffer-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver\4.1.115.Final\netty-resolver-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-haproxy\4.1.115.Final\netty-codec-haproxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec\4.1.115.Final\netty-codec-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http2\4.1.115.Final\netty-codec-http2-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler\4.1.115.Final\netty-handler-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http\4.1.115.Final\netty-codec-http-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns\4.1.115.Final\netty-resolver-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-dns\4.1.115.Final\netty-codec-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\I01403.LIWEI\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler-proxy\4.1.115.Final\netty-handler-proxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-socks\4.1.115.Final\netty-codec-socks-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.115.Final\netty-transport-classes-epoll-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.115.Final\netty-transport-classes-kqueue-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.115.Final\netty-resolver-dns-classes-macos-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-classes\2.0.69.Final\netty-tcnative-classes-2.0.69.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-windows-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.17.0\brotli4j-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\service\1.17.0\service-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.17.0\native-windows-x86_64-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\I01403.LIWEI\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\I01403.LIWEI\.m2\repository\de\siegmar\fastcsv\3.4.0\fastcsv-3.4.0.jar;C:\Users\I01403.LIWEI\.m2\repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\classgraph\classgraph\4.8.179\classgraph-4.8.179.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\I01403.LIWEI"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire7813585043208240317\surefirebooter-20251118175219178_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12-54"/>
+    <property name="user.name" value="I01403.LIWEI"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\I01403.LIWEI\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\I01403~1.LIW\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Users\I01403.LIWEI\Downloads\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Users\I01403.LIWEI\AppData\Local\Microsoft\WindowsApps;C:\Users\I01403.LIWEI\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\I01403.LIWEI\AppData\Roaming\npm;C:\Users\I01403.LIWEI\AppData\Local\Programs\Git\cmd;c:\Users\I01403.LIWEI\.vscode\extensions\vscjava.vscode-java-debug-0.58.3\bundled\scripts\noConfigScripts;c:\Users\I01403.LIWEI\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="24.0.2+12-54"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="[1:8] Successful login with valid credentials" classname="examples/loginwei/login" time="0.432">
+    <system-out><![CDATA[17:53:11.963 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:53:11.969 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:53:11.971 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:53:11.971 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:53:11.971 [main] INFO  com.intuit.karate - API Path: /api 
+17:53:11.975 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 108
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"loginuser1763463191974","email":"loginuser1763463191974@example.com","password":"LoginPass123"}
+
+17:53:12.183 [main] DEBUG com.intuit.karate - response time in milliseconds: 207
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:53:12 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 136
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"88-QQ+0EQeas6F3PCbX6zgrKOCtCps"
+{"user":{"id":1652,"username":"loginuser1763463191974","email":"loginuser1763463191974@example.com","role":"visitor","status":"active"}}
+
+17:53:12.186 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 63
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"loginuser1763463191974","password":"LoginPass123"}
+
+17:53:12.396 [main] DEBUG com.intuit.karate - response time in milliseconds: 209
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:53:12 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 136
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"88-QQ+0EQeas6F3PCbX6zgrKOCtCps"
+{"user":{"id":1652,"username":"loginuser1763463191974","email":"loginuser1763463191974@example.com","role":"visitor","status":"active"}}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[2:35] Login validation - all fields required" classname="examples/loginwei/login" time="0.137">
+    <system-out><![CDATA[17:53:12.409 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:53:12.415 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:53:12.415 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:53:12.416 [main] INFO  com.intuit.karate - API Path: /api 
+17:53:12.422 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 20
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"liwei"}
+
+17:53:12.540 [main] DEBUG com.intuit.karate - response time in milliseconds: 118
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:53:12 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-19IEMt6bW0w6E9cWkJdWVQhCmEo"
+{"error":"All fields required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[3:43] Login with invalid username" classname="examples/loginwei/login" time="0.1">
+    <system-out><![CDATA[17:53:12.549 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:53:12.553 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:53:12.554 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:53:12.554 [main] INFO  com.intuit.karate - API Path: /api 
+17:53:12.557 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 51
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"nonexistentuser","password":"1111111"}
+
+17:53:12.642 [main] DEBUG com.intuit.karate - response time in milliseconds: 85
+1 < 401
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:53:12 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-467J/F6acdRKEDWMuJM8AWW0irY"
+{"error":"Invalid credentials."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[4:52] Login with invalid password" classname="examples/loginwei/login" time="0.156">
+    <system-out><![CDATA[17:53:12.652 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:53:12.654 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:53:12.654 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:53:12.654 [main] INFO  com.intuit.karate - API Path: /api 
+17:53:12.656 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/login
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 47
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"sisil","password":"wrongpassword"}
+
+17:53:12.802 [main] DEBUG com.intuit.karate - response time in milliseconds: 146
+1 < 403
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:53:13 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 58
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"3a-3ydZLMY5ZPnxxnQkeqgKxSQOdV4"
+{"error":"Account status: request. Please contact admin."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[5:61] Login performance" classname="examples/loginwei/login" time="0.602">
+    <system-out><![CDATA[17:53:12.817 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:53:12.821 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:53:12.821 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:53:12.821 [main] INFO  com.intuit.karate - API Path: /api 
+17:53:12.831 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"perfuser1763463192827","email":"perfuser1763463192827@example.com","password":"PerfPass123"}
+
+17:53:13.088 [main] DEBUG com.intuit.karate - response time in milliseconds: 256
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:53:13 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 134
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"86-cBxR27/KvdYd2A7b1A9z3Ol0qws"
+{"user":{"id":1653,"username":"perfuser1763463192827","email":"perfuser1763463192827@example.com","role":"visitor","status":"active"}}
+
+17:53:13.091 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 61
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"perfuser1763463192827","password":"PerfPass123"}
+
+17:53:13.247 [main] DEBUG com.intuit.karate - response time in milliseconds: 155
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:53:13 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 134
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"86-cBxR27/KvdYd2A7b1A9z3Ol0qws"
+{"user":{"id":1653,"username":"perfuser1763463192827","email":"perfuser1763463192827@example.com","role":"visitor","status":"active"}}
+
+---------------------------------------------------------
+feature: classpath:examples/loginwei/login.feature
+scenarios:  5 | passed:  5 | failed:  0 | time: 1,2097
+---------------------------------------------------------
+
+Karate version: 1.5.1
+======================================================
+elapsed:   1,37 | threads:    1 | thread time: 1,21 
+features:     1 | skipped:    0 | efficiency: 0,88
+scenarios:    5 | passed:     5 | failed: 0
+======================================================
+
+HTML report: (paste into browser to view) | Karate version: 1.5.1
+file:///C:/Users/I01403.LIWEI/Downloads/karate-template-main/karate-template-main/target/karate-reports/karate-summary.html
+===================================================================
+
+]]></system-out>
+  </testcase>
+</testsuite>

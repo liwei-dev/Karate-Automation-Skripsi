@@ -1,0 +1,1881 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="examples.user.UserApiTestRunner" time="11.539" tests="48" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\test-classes;C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\classes;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-junit5\1.5.1\karate-junit5-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-core\1.5.1\karate-core-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\I01403.LIWEI\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\com\linecorp\armeria\armeria\1.31.3\armeria-1.31.3.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.1\jackson-core-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.1\jackson-annotations-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.1\jackson-databind-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.1\jackson-datatype-jdk8-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.1\jackson-datatype-jsr310-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-core\1.13.6\micrometer-core-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-commons\1.13.6\micrometer-commons-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-observation\1.13.6\micrometer-observation-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.2\HdrHistogram-2.2.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport\4.1.115.Final\netty-transport-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-common\4.1.115.Final\netty-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-buffer\4.1.115.Final\netty-buffer-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver\4.1.115.Final\netty-resolver-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-haproxy\4.1.115.Final\netty-codec-haproxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec\4.1.115.Final\netty-codec-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http2\4.1.115.Final\netty-codec-http2-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler\4.1.115.Final\netty-handler-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http\4.1.115.Final\netty-codec-http-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns\4.1.115.Final\netty-resolver-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-dns\4.1.115.Final\netty-codec-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\I01403.LIWEI\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler-proxy\4.1.115.Final\netty-handler-proxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-socks\4.1.115.Final\netty-codec-socks-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.115.Final\netty-transport-classes-epoll-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.115.Final\netty-transport-classes-kqueue-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.115.Final\netty-resolver-dns-classes-macos-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-classes\2.0.69.Final\netty-tcnative-classes-2.0.69.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-windows-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.17.0\brotli4j-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\service\1.17.0\service-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.17.0\native-windows-x86_64-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\I01403.LIWEI\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\I01403.LIWEI\.m2\repository\de\siegmar\fastcsv\3.4.0\fastcsv-3.4.0.jar;C:\Users\I01403.LIWEI\.m2\repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\classgraph\classgraph\4.8.179\classgraph-4.8.179.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ID"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+    <property name="sun.java.command" value="C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire5469692704148587776\surefirebooter-20251118171849062_3.jar C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire5469692704148587776 2025-11-18T17-18-48_897-jvmRun1 surefire-20251118171849062_1tmp surefire_0-20251118171849062_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="examples.**.*Runner,examples.**.*Suites"/>
+    <property name="surefire.test.class.path" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\test-classes;C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\classes;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-junit5\1.5.1\karate-junit5-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-core\1.5.1\karate-core-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\I01403.LIWEI\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\com\linecorp\armeria\armeria\1.31.3\armeria-1.31.3.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.1\jackson-core-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.1\jackson-annotations-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.1\jackson-databind-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.1\jackson-datatype-jdk8-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.1\jackson-datatype-jsr310-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-core\1.13.6\micrometer-core-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-commons\1.13.6\micrometer-commons-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-observation\1.13.6\micrometer-observation-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.2\HdrHistogram-2.2.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport\4.1.115.Final\netty-transport-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-common\4.1.115.Final\netty-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-buffer\4.1.115.Final\netty-buffer-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver\4.1.115.Final\netty-resolver-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-haproxy\4.1.115.Final\netty-codec-haproxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec\4.1.115.Final\netty-codec-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http2\4.1.115.Final\netty-codec-http2-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler\4.1.115.Final\netty-handler-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http\4.1.115.Final\netty-codec-http-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns\4.1.115.Final\netty-resolver-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-dns\4.1.115.Final\netty-codec-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\I01403.LIWEI\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler-proxy\4.1.115.Final\netty-handler-proxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-socks\4.1.115.Final\netty-codec-socks-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.115.Final\netty-transport-classes-epoll-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.115.Final\netty-transport-classes-kqueue-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.115.Final\netty-resolver-dns-classes-macos-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-classes\2.0.69.Final\netty-tcnative-classes-2.0.69.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-windows-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.17.0\brotli4j-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\service\1.17.0\service-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.17.0\native-windows-x86_64-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\I01403.LIWEI\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\I01403.LIWEI\.m2\repository\de\siegmar\fastcsv\3.4.0\fastcsv-3.4.0.jar;C:\Users\I01403.LIWEI\.m2\repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\classgraph\classgraph\4.8.179\classgraph-4.8.179.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\I01403.LIWEI"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire5469692704148587776\surefirebooter-20251118171849062_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12-54"/>
+    <property name="user.name" value="I01403.LIWEI"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\I01403.LIWEI\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\I01403~1.LIW\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Users\I01403.LIWEI\Downloads\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Users\I01403.LIWEI\AppData\Local\Microsoft\WindowsApps;C:\Users\I01403.LIWEI\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\I01403.LIWEI\AppData\Roaming\npm;C:\Users\I01403.LIWEI\AppData\Local\Programs\Git\cmd;c:\Users\I01403.LIWEI\.vscode\extensions\vscjava.vscode-java-debug-0.58.3\bundled\scripts\noConfigScripts;c:\Users\I01403.LIWEI\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="24.0.2+12-54"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="[1:8] Request password reset with valid registered email" classname="examples/user/reset" time="0.165">
+    <system-out><![CDATA[17:22:48.958 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:22:48.964 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:48.965 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:48.965 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:48.965 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:48.969 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 53
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"11111111"}
+
+17:22:49.125 [main] DEBUG com.intuit.karate - response time in milliseconds: 155
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:49 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[2:18] Check reset status for pending request" classname="examples/user/reset" time="0.611">
+    <system-out><![CDATA[17:22:49.136 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:49.140 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:49.140 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:49.140 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:49.143 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 53
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"11111111"}
+
+17:22:49.625 [main] DEBUG com.intuit.karate - response time in milliseconds: 482
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:49 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+17:22:49.628 [main] DEBUG com.intuit.karate - request:
+2 > GET http://liweischolar.my.id:80/api/check-reset-status?email=sisil%40gmail.com
+2 > Content-Type: application/json
+2 > Accept: application/json
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+17:22:49.742 [main] DEBUG com.intuit.karate - response time in milliseconds: 113
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:22:49 GMT
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"14-+PPCfGUV5Win0yn6Vy+U/NjbBbI"
+2 < Content-Type: application/json;charset=utf-8
+2 < Content-Length: 20
+{"status":"request"}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[3:35] Request reset validation - all fields required" classname="examples/user/reset" time="0.089">
+    <system-out><![CDATA[17:22:49.750 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:49.753 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:49.753 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:49.753 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:49.755 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 29
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com\t"}
+
+17:22:49.836 [main] DEBUG com.intuit.karate - response time in milliseconds: 81
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:50 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 44
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2c-soNr2GlSiZPMonrphFjZ3JeSAEo"
+{"error":"Email and new password required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[4:42] Request reset validation - missing email" classname="examples/user/reset" time="0.109">
+    <system-out><![CDATA[17:22:49.841 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:49.843 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:49.843 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:49.843 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:49.846 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 28
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"new_password":"825220055"}
+
+17:22:49.948 [main] DEBUG com.intuit.karate - response time in milliseconds: 101
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:50 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 44
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2c-soNr2GlSiZPMonrphFjZ3JeSAEo"
+{"error":"Email and new password required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[5:49] Request reset validation - missing new password" classname="examples/user/reset" time="0.086">
+    <system-out><![CDATA[17:22:49.956 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:49.960 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:49.960 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:49.960 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:49.964 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 29
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com\t"}
+
+17:22:50.037 [main] DEBUG com.intuit.karate - response time in milliseconds: 73
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:50 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 44
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2c-soNr2GlSiZPMonrphFjZ3JeSAEo"
+{"error":"Email and new password required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[6:57] Request reset validation - password too short" classname="examples/user/reset" time="0.104">
+    <system-out><![CDATA[17:22:50.046 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:50.049 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:50.049 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:50.049 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:50.053 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 54
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com\t","new_password":"1234567"}
+
+17:22:50.146 [main] DEBUG com.intuit.karate - response time in milliseconds: 93
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:50 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 56
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"38-avTuqeDz5R0ySpOGZ6tFFKeGRF4"
+{"error":"Password must be at least 8 characters long."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[7:71] Request reset with unregistered email" classname="examples/user/reset" time="0.747">
+    <system-out><![CDATA[17:22:50.154 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:50.157 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:50.157 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:50.157 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:50.161 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 68
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"unregistered@example.com","new_password":"newpassword123"}
+
+17:22:50.896 [main] DEBUG com.intuit.karate - response time in milliseconds: 735
+1 < 404
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:51 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 27
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4"
+{"error":"User not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[8:85] Check reset status with unregistered email" classname="examples/user/reset" time="0.099">
+    <system-out><![CDATA[17:22:50.900 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:50.904 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:50.904 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:50.904 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:50.905 [main] DEBUG com.intuit.karate - request:
+1 > GET http://liweischolar.my.id:80/api/check-reset-status?email=unregistered%40example.com
+1 > Content-Type: application/json
+1 > Accept: application/json
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:22:50.996 [main] DEBUG com.intuit.karate - response time in milliseconds: 91
+1 < 404
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:51 GMT
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4"
+1 < Content-Type: application/json;charset=utf-8
+1 < Content-Length: 27
+{"error":"User not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[9:93] Request reset with empty email" classname="examples/user/reset" time="0.116">
+    <system-out><![CDATA[17:22:51.005 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:51.008 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:51.008 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:51.008 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:51.011 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 44
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"","new_password":"newpassword123"}
+
+17:22:51.117 [main] DEBUG com.intuit.karate - response time in milliseconds: 106
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:51 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 44
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2c-soNr2GlSiZPMonrphFjZ3JeSAEo"
+{"error":"Email and new password required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[10:107] Request reset with empty password" classname="examples/user/reset" time="0.276">
+    <system-out><![CDATA[17:22:51.124 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:51.128 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:51.128 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:51.128 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:51.130 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 47
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com\t","new_password":""}
+
+17:22:51.397 [main] DEBUG com.intuit.karate - response time in milliseconds: 267
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:51 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 44
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2c-soNr2GlSiZPMonrphFjZ3JeSAEo"
+{"error":"Email and new password required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[11:121] Request reset with null values" classname="examples/user/reset" time="0.09">
+    <system-out><![CDATA[17:22:51.403 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:51.405 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:51.405 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:51.405 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:51.408 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 34
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":null,"new_password":null}
+
+17:22:51.491 [main] DEBUG com.intuit.karate - response time in milliseconds: 82
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:51 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 44
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2c-soNr2GlSiZPMonrphFjZ3JeSAEo"
+{"error":"Email and new password required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[12:135] Request reset with whitespace email" classname="examples/user/reset" time="0.155">
+    <system-out><![CDATA[17:22:51.497 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:51.499 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:51.499 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:51.499 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:51.501 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 47
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"   ","new_password":"newpassword123"}
+
+17:22:51.648 [main] DEBUG com.intuit.karate - response time in milliseconds: 147
+1 < 404
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:51 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 27
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4"
+{"error":"User not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[13:149] Request reset with whitespace password" classname="examples/user/reset" time="0.218">
+    <system-out><![CDATA[17:22:51.654 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:51.658 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:51.658 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:51.658 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:51.661 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 50
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com\t","new_password":"   "}
+
+17:22:51.869 [main] DEBUG com.intuit.karate - response time in milliseconds: 207
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:51 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 56
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"38-avTuqeDz5R0ySpOGZ6tFFKeGRF4"
+{"error":"Password must be at least 8 characters long."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[14:163] Request reset with minimum valid password (8 characters)" classname="examples/user/reset" time="0.443">
+    <system-out><![CDATA[17:22:51.881 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:51.885 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:51.885 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:51.886 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:51.890 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 53
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"12345678"}
+
+17:22:52.320 [main] DEBUG com.intuit.karate - response time in milliseconds: 430
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:52 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[15:177] Request reset with very long password" classname="examples/user/reset" time="0.173">
+    <system-out><![CDATA[17:22:52.329 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:52.331 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:52.331 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:52.331 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:52.335 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 1045
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+
+17:22:52.500 [main] DEBUG com.intuit.karate - response time in milliseconds: 165
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:52 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[16:193] Request reset SQL injection attempt in email" classname="examples/user/reset" time="0.163">
+    <system-out><![CDATA[17:22:52.505 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:52.506 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:52.506 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:52.506 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:52.508 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 72
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"admin'; DROP TABLE users; --","new_password":"newpassword123"}
+
+17:22:52.666 [main] DEBUG com.intuit.karate - response time in milliseconds: 158
+1 < 404
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:52 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 27
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4"
+{"error":"User not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[17:207] Request reset XSS attempt in email" classname="examples/user/reset" time="0.241">
+    <system-out><![CDATA[17:22:52.672 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:52.674 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:52.674 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:52.675 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:52.677 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 74
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"<script>alert('xss')<\/script>","new_password":"newpassword123"}
+
+17:22:52.910 [main] DEBUG com.intuit.karate - response time in milliseconds: 232
+1 < 404
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:53 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 27
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4"
+{"error":"User not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[18:221] Request reset with malicious password content" classname="examples/user/reset" time="0.194">
+    <system-out><![CDATA[17:22:52.915 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:52.917 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:52.917 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:52.917 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:52.920 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 75
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"<script>alert('xss')<\/script>"}
+
+17:22:53.107 [main] DEBUG com.intuit.karate - response time in milliseconds: 187
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:53 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[19:235] Request reset with special characters in password" classname="examples/user/reset" time="0.189">
+    <system-out><![CDATA[17:22:53.113 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:53.115 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:53.115 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:53.115 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:53.117 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 64
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"special@#$%^&*()123"}
+
+17:22:53.299 [main] DEBUG com.intuit.karate - response time in milliseconds: 182
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:53 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[20:249] Request reset with unicode characters in password" classname="examples/user/reset" time="0.233">
+    <system-out><![CDATA[17:22:53.309 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:53.313 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:53.313 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:53.313 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:53.316 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 61
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"密码测试1234"}
+
+17:22:53.538 [main] DEBUG com.intuit.karate - response time in milliseconds: 222
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:53 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[21:263] Check reset status with different email case" classname="examples/user/reset" time="0.628">
+    <system-out><![CDATA[17:22:53.552 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:53.555 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:53.556 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:53.556 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:53.560 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 59
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"newpassword123"}
+
+17:22:53.861 [main] DEBUG com.intuit.karate - response time in milliseconds: 299
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:54 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+17:22:53.863 [main] DEBUG com.intuit.karate - request:
+2 > GET http://liweischolar.my.id:80/api/check-reset-status?email=SISIL%40GMAIL.COM
+2 > Content-Type: application/json
+2 > Accept: application/json
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+17:22:54.174 [main] DEBUG com.intuit.karate - response time in milliseconds: 310
+2 < 404
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:22:54 GMT
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"1b-uQVUv96QRqq6/xLE9rzNrbPmSa4"
+2 < Content-Type: application/json;charset=utf-8
+2 < Content-Length: 27
+{"error":"User not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[22:284] Multiple reset requests for same email" classname="examples/user/reset" time="0.74">
+    <system-out><![CDATA[17:22:54.180 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:54.182 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:54.182 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:54.182 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:54.183 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 60
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"firstrequest123"}
+
+17:22:54.402 [main] DEBUG com.intuit.karate - response time in milliseconds: 219
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:54 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+17:22:54.404 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/request-reset
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 61
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"secondrequest456"}
+
+17:22:54.919 [main] DEBUG com.intuit.karate - response time in milliseconds: 515
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:22:54 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 55
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[23:308] Check reset status validation - missing email parameter" classname="examples/user/reset" time="0.44">
+    <system-out><![CDATA[17:22:54.924 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:54.927 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:54.927 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:54.927 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:54.929 [main] DEBUG com.intuit.karate - request:
+1 > GET http://liweischolar.my.id:80/api/check-reset-status
+1 > Content-Type: application/json
+1 > Accept: application/json
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:22:55.361 [main] DEBUG com.intuit.karate - response time in milliseconds: 432
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:55 GMT
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"1b-nv8uQ2zdgcwDwQdeFEJ19Z1xh6E"
+1 < Content-Type: application/json;charset=utf-8
+1 < Content-Length: 27
+{"error":"Email required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[24:315] Check reset status validation - empty email parameter" classname="examples/user/reset" time="0.128">
+    <system-out><![CDATA[17:22:55.365 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:55.367 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:55.367 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:55.367 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:55.369 [main] DEBUG com.intuit.karate - request:
+1 > GET http://liweischolar.my.id:80/api/check-reset-status?email=
+1 > Content-Type: application/json
+1 > Accept: application/json
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:22:55.491 [main] DEBUG com.intuit.karate - response time in milliseconds: 121
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:55 GMT
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"1b-nv8uQ2zdgcwDwQdeFEJ19Z1xh6E"
+1 < Content-Type: application/json;charset=utf-8
+1 < Content-Length: 27
+{"error":"Email required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[25:323] Complete password reset workflow simulation" classname="examples/user/reset" time="0.469">
+    <system-out><![CDATA[17:22:55.499 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:55.502 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:55.502 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:55.502 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:55.506 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 53
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"11111111"}
+
+17:22:55.672 [main] DEBUG com.intuit.karate - response time in milliseconds: 166
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:55 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+17:22:55.673 [main] DEBUG com.intuit.karate - request:
+2 > GET http://liweischolar.my.id:80/api/check-reset-status?email=sisil%40gmail.com
+2 > Content-Type: application/json
+2 > Accept: application/json
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+
+
+17:22:55.770 [main] DEBUG com.intuit.karate - response time in milliseconds: 96
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:22:55 GMT
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"14-+PPCfGUV5Win0yn6Vy+U/NjbBbI"
+2 < Content-Type: application/json;charset=utf-8
+2 < Content-Length: 20
+{"status":"request"}
+
+17:22:55.772 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/login
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 41
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"username":"sisil","password":"1111111"}
+
+17:22:55.854 [main] DEBUG com.intuit.karate - response time in milliseconds: 82
+3 < 403
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:22:56 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 58
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"3a-3ydZLMY5ZPnxxnQkeqgKxSQOdV4"
+{"error":"Account status: request. Please contact admin."}
+
+17:22:55.855 [main] DEBUG com.intuit.karate - request:
+4 > POST http://liweischolar.my.id:80/api/login
+4 > Content-Type: application/json; charset=UTF-8
+4 > Accept: application/json
+4 > Content-Length: 42
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+{"username":"sisil","password":"11111111"}
+
+17:22:55.964 [main] DEBUG com.intuit.karate - response time in milliseconds: 109
+4 < 403
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:22:56 GMT
+4 < Content-Type: application/json; charset=utf-8
+4 < Content-Length: 58
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"3a-3ydZLMY5ZPnxxnQkeqgKxSQOdV4"
+{"error":"Account status: request. Please contact admin."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[26:355] Reset request response time validation" classname="examples/user/reset" time="0.189">
+    <system-out><![CDATA[17:22:55.970 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:55.972 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:55.972 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:55.972 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:55.974 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/request-reset
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 59
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"sisil@gmail.com","new_password":"performance123"}
+
+17:22:56.157 [main] DEBUG com.intuit.karate - response time in milliseconds: 182
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:56 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 55
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"37-zKKUhy0Guk7vJSPv7WBUUVxKZoQ"
+{"message":"Reset request sent. Await admin approval."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[27:371] Check status response time validation" classname="examples/user/reset" time="0.404">
+    <system-out><![CDATA[17:22:56.163 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:56.165 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:56.165 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:56.165 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:56.166 [main] DEBUG com.intuit.karate - request:
+1 > GET http://liweischolar.my.id:80/api/check-reset-status?email=sisil%40gmail.com
+1 > Content-Type: application/json
+1 > Accept: application/json
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:22:56.285 [main] DEBUG com.intuit.karate - response time in milliseconds: 119
+1 < 200
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:56 GMT
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"14-+PPCfGUV5Win0yn6Vy+U/NjbBbI"
+1 < Content-Type: application/json;charset=utf-8
+1 < Content-Length: 20
+{"status":"request"}
+
+---------------------------------------------------------
+feature: classpath:examples/user/reset.feature
+scenarios: 27 | passed: 27 | failed:  0 | time: 7,0462
+---------------------------------------------------------
+
+Karate version: 1.5.1
+======================================================
+elapsed:   7,50 | threads:    1 | thread time: 7,05 
+features:     1 | skipped:    0 | efficiency: 0,94
+scenarios:   27 | passed:    27 | failed: 0
+======================================================
+
+HTML report: (paste into browser to view) | Karate version: 1.5.1
+file:///C:/Users/I01403.LIWEI/Downloads/karate-template-main/karate-template-main/target/karate-reports/karate-summary.html
+===================================================================
+
+]]></system-out>
+  </testcase>
+  <testcase name="[1:8] Register new user with valid data" classname="examples/user/registration" time="0.202">
+    <system-out><![CDATA[17:22:56.573 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:22:56.584 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:56.591 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:56.591 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:56.592 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:56.598 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 109
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"testuser1763461376595","email":"test1763461376595@stu.untar.ac.id","password":"testpassword123"}
+
+17:22:56.777 [main] DEBUG com.intuit.karate - response time in milliseconds: 179
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:56 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 134
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"86-qSVwvvme4zl3IWjAF9rUL3kVMUU"
+{"user":{"id":1601,"username":"testuser1763461376595","email":"test1763461376595@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[2:31] Registration validation - all fields required" classname="examples/user/registration" time="0.139">
+    <system-out><![CDATA[17:22:56.784 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:56.787 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:56.787 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:56.787 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:56.788 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 44
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"test","password":"password123"}
+
+17:22:56.920 [main] DEBUG com.intuit.karate - response time in milliseconds: 132
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-19IEMt6bW0w6E9cWkJdWVQhCmEo"
+{"error":"All fields required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[3:38] Registration validation - missing username" classname="examples/user/registration" time="0.099">
+    <system-out><![CDATA[17:22:56.927 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:56.930 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:56.930 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:56.930 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:56.932 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 53
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"email":"test@example.com","password":"password123"}
+
+17:22:57.022 [main] DEBUG com.intuit.karate - response time in milliseconds: 90
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-19IEMt6bW0w6E9cWkJdWVQhCmEo"
+{"error":"All fields required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[4:45] Registration validation - missing email" classname="examples/user/registration" time="0.119">
+    <system-out><![CDATA[17:22:57.029 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:57.032 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:57.032 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:57.032 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:57.034 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 48
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"testuser","password":"password123"}
+
+17:22:57.144 [main] DEBUG com.intuit.karate - response time in milliseconds: 110
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-19IEMt6bW0w6E9cWkJdWVQhCmEo"
+{"error":"All fields required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[5:52] Registration validation - missing password" classname="examples/user/registration" time="0.09">
+    <system-out><![CDATA[17:22:57.150 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:57.152 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:57.152 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:57.152 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:57.154 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 50
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"testuser","email":"test@example.com"}
+
+17:22:57.238 [main] DEBUG com.intuit.karate - response time in milliseconds: 83
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-19IEMt6bW0w6E9cWkJdWVQhCmEo"
+{"error":"All fields required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[6:60] Registration validation - password too short" classname="examples/user/registration" time="0.096">
+    <system-out><![CDATA[17:22:57.244 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:57.246 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:57.246 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:57.246 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:57.248 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 89
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"test#(uniqueId)","email":"test#(uniqueId)@example.com","password":"1234567"}
+
+17:22:57.336 [main] DEBUG com.intuit.karate - response time in milliseconds: 88
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 56
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"38-avTuqeDz5R0ySpOGZ6tFFKeGRF4"
+{"error":"Password must be at least 8 characters long."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[7:77] Registration validation - username with uppercase letters" classname="examples/user/registration" time="0.108">
+    <system-out><![CDATA[17:22:57.341 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:57.345 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:57.345 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:57.345 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:57.347 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 97
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"TestUser#(uniqueId)","email":"test#(uniqueId)@example.com","password":"password123"}
+
+17:22:57.446 [main] DEBUG com.intuit.karate - response time in milliseconds: 98
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"4f-6FiiJfAtQR3t7ZMORtsrjZAtlXc"
+{"error":"Username may contain only lowercase letters and numbers (a-z, 0-9)."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[8:94] Registration validation - username with special characters" classname="examples/user/registration" time="0.128">
+    <system-out><![CDATA[17:22:57.453 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:57.455 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:57.455 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:57.455 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:57.459 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 99
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"test-user@#(uniqueId)","email":"test#(uniqueId)@example.com","password":"password123"}
+
+17:22:57.577 [main] DEBUG com.intuit.karate - response time in milliseconds: 117
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"4f-6FiiJfAtQR3t7ZMORtsrjZAtlXc"
+{"error":"Username may contain only lowercase letters and numbers (a-z, 0-9)."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[9:111] Registration validation - username with spaces" classname="examples/user/registration" time="0.085">
+    <system-out><![CDATA[17:22:57.586 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:57.591 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:57.591 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:57.591 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:57.598 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 98
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"test user#(uniqueId)","email":"test#(uniqueId)@example.com","password":"password123"}
+
+17:22:57.666 [main] DEBUG com.intuit.karate - response time in milliseconds: 68
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:57 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"4f-6FiiJfAtQR3t7ZMORtsrjZAtlXc"
+{"error":"Username may contain only lowercase letters and numbers (a-z, 0-9)."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[10:128] Registration conflict - duplicate username" classname="examples/user/registration" time="0.37">
+    <system-out><![CDATA[17:22:57.673 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:57.677 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:57.677 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:57.677 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:57.680 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 103
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"duplicate1763461377679","email":"first1763461377679@example.com","password":"password123"}
+
+17:22:57.853 [main] DEBUG com.intuit.karate - response time in milliseconds: 173
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:58 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 132
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"84-Mx4cjXOkYTYmqawaMkHOQR3/WwE"
+{"user":{"id":1602,"username":"duplicate1763461377679","email":"first1763461377679@example.com","role":"visitor","status":"active"}}
+
+17:22:57.856 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/register
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 104
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"duplicate1763461377679","email":"second1763461377679@example.com","password":"password456"}
+
+17:22:58.039 [main] DEBUG com.intuit.karate - response time in milliseconds: 183
+2 < 409
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:22:58 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 45
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"2d-rVvFHTb1vZ4oOSzk8KRtytOoZP4"
+{"error":"Username or email already exists."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[11:162] Registration conflict - duplicate email" classname="examples/user/registration" time="0.361">
+    <system-out><![CDATA[17:22:58.051 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:58.056 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:58.056 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:58.056 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:58.063 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 111
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"first1763461378060","email":"#('duplicate' + uniqueId + '@example.com')","password":"password123"}
+
+17:22:58.237 [main] DEBUG com.intuit.karate - response time in milliseconds: 174
+1 < 409
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:58 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 45
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2d-rVvFHTb1vZ4oOSzk8KRtytOoZP4"
+{"error":"Username or email already exists."}
+
+17:22:58.241 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/register
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 112
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"second1763461378060","email":"#('duplicate' + uniqueId + '@example.com')","password":"password456"}
+
+17:22:58.407 [main] DEBUG com.intuit.karate - response time in milliseconds: 166
+2 < 409
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:22:58 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 45
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"2d-rVvFHTb1vZ4oOSzk8KRtytOoZP4"
+{"error":"Username or email already exists."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[12:197] Registration boundary - minimum valid password" classname="examples/user/registration" time="0.203">
+    <system-out><![CDATA[17:22:58.415 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:58.419 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:58.419 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:58.419 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:58.424 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 100
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"minpass1763461378421","email":"minpass1763461378421@example.com","password":"12345678"}
+
+17:22:58.615 [main] DEBUG com.intuit.karate - response time in milliseconds: 191
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:58 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 132
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"84-4FV8hd8HsFsqF54b4aS/5FBUQxQ"
+{"user":{"id":1606,"username":"minpass1763461378421","email":"minpass1763461378421@example.com","role":"visitor","status":"active"}}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[13:214] Registration boundary - single character username" classname="examples/user/registration" time="0.165">
+    <system-out><![CDATA[17:22:58.624 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:58.628 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:58.628 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:58.628 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:58.632 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 81
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"a","email":"single#(uniqueId)@example.com","password":"password123"}
+
+17:22:58.784 [main] DEBUG com.intuit.karate - response time in milliseconds: 152
+1 < 409
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 45
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"2d-rVvFHTb1vZ4oOSzk8KRtytOoZP4"
+{"error":"Username or email already exists."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[14:232] Registration boundary - numeric only username" classname="examples/user/registration" time="0.213">
+    <system-out><![CDATA[17:22:58.789 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:58.793 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:58.793 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:58.793 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:58.797 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 96
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"1763461378795","email":"numeric1763461378795@example.com","password":"password123"}
+
+17:22:58.997 [main] DEBUG com.intuit.karate - response time in milliseconds: 199
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 125
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"7d-mECT8nI1PlKcmNr8DnHsT1Q2RzU"
+{"user":{"id":1608,"username":"1763461378795","email":"numeric1763461378795@example.com","role":"visitor","status":"active"}}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[15:249] Registration edge case - empty strings" classname="examples/user/registration" time="0.109">
+    <system-out><![CDATA[17:22:59.009 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:59.013 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:59.013 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:59.013 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:59.016 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 40
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"","email":"","password":""}
+
+17:22:59.113 [main] DEBUG com.intuit.karate - response time in milliseconds: 97
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-19IEMt6bW0w6E9cWkJdWVQhCmEo"
+{"error":"All fields required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[16:264] Registration edge case - null values" classname="examples/user/registration" time="0.135">
+    <system-out><![CDATA[17:22:59.122 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:59.125 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:59.125 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:59.125 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:59.127 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 46
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":null,"email":null,"password":null}
+
+17:22:59.253 [main] DEBUG com.intuit.karate - response time in milliseconds: 126
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 32
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"20-19IEMt6bW0w6E9cWkJdWVQhCmEo"
+{"error":"All fields required."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[17:279] Registration edge case - whitespace only username" classname="examples/user/registration" time="0.105">
+    <system-out><![CDATA[17:22:59.262 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:59.265 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:59.265 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:59.265 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:59.269 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 87
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"   ","email":"whitespace#(uniqueId)@example.com","password":"password123"}
+
+17:22:59.362 [main] DEBUG com.intuit.karate - response time in milliseconds: 93
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"4f-6FiiJfAtQR3t7ZMORtsrjZAtlXc"
+{"error":"Username may contain only lowercase letters and numbers (a-z, 0-9)."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[18:296] Registration security - SQL injection attempt in username" classname="examples/user/registration" time="0.157">
+    <system-out><![CDATA[17:22:59.368 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:59.370 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:59.370 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:59.370 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:59.372 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"admin'; DROP TABLE users; --","email":"sql#(uniqueId)@example.com","password":"password123"}
+
+17:22:59.522 [main] DEBUG com.intuit.karate - response time in milliseconds: 150
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"4f-6FiiJfAtQR3t7ZMORtsrjZAtlXc"
+{"error":"Username may contain only lowercase letters and numbers (a-z, 0-9)."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[19:313] Registration security - XSS attempt in username" classname="examples/user/registration" time="0.131">
+    <system-out><![CDATA[17:22:59.528 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:59.530 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:59.530 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:59.530 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:59.532 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 107
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"<script>alert('xss')<\/script>","email":"xss#(uniqueId)@example.com","password":"password123"}
+
+17:22:59.655 [main] DEBUG com.intuit.karate - response time in milliseconds: 123
+1 < 400
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:22:59 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 79
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"4f-6FiiJfAtQR3t7ZMORtsrjZAtlXc"
+{"error":"Username may contain only lowercase letters and numbers (a-z, 0-9)."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[20:330] Registration performance - response time check" classname="examples/user/registration" time="0.242">
+    <system-out><![CDATA[17:22:59.663 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:59.664 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:59.665 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:59.665 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:59.668 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"perftest1763461379665","email":"perftest1763461379665@example.com","password":"password123"}
+
+17:22:59.902 [main] DEBUG com.intuit.karate - response time in milliseconds: 234
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:23:00 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 134
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"86-kOFpbmpLBKt/8J6qXREtA3MaQlc"
+{"user":{"id":1609,"username":"perftest1763461379665","email":"perftest1763461379665@example.com","role":"visitor","status":"active"}}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[21:348] Registration comprehensive - verify user defaults" classname="examples/user/registration" time="0.49">
+    <system-out><![CDATA[17:22:59.910 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:22:59.913 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:22:59.913 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:22:59.913 [main] INFO  com.intuit.karate - API Path: /api 
+17:22:59.917 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 124
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"comprehensive1763461379914","email":"comprehensive1763461379914@stu.untar.ac.id","password":"comprehensive123"}
+
+17:23:00.144 [main] DEBUG com.intuit.karate - response time in milliseconds: 227
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:23:00 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 148
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"94-T3g54agtzc75BoVpBS4YJSQKR4U"
+{"user":{"id":1610,"username":"comprehensive1763461379914","email":"comprehensive1763461379914@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+---------------------------------------------------------
+feature: classpath:examples/user/registration.feature
+scenarios: 21 | passed: 21 | failed:  0 | time: 3,3344
+---------------------------------------------------------
+
+Karate version: 1.5.1
+======================================================
+elapsed:   3,74 | threads:    1 | thread time: 3,33 
+features:     1 | skipped:    0 | efficiency: 0,89
+scenarios:   21 | passed:    21 | failed: 0
+======================================================
+
+HTML report: (paste into browser to view) | Karate version: 1.5.1
+file:///C:/Users/I01403.LIWEI/Downloads/karate-template-main/karate-template-main/target/karate-reports/karate-summary.html
+===================================================================
+
+]]></system-out>
+  </testcase>
+</testsuite>

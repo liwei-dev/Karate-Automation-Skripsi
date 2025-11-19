@@ -1,0 +1,2852 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="examples.bookmarks.BookmarkApiTestRunner" time="19.009" tests="29" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\test-classes;C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\classes;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-junit5\1.5.1\karate-junit5-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-core\1.5.1\karate-core-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\I01403.LIWEI\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\com\linecorp\armeria\armeria\1.31.3\armeria-1.31.3.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.1\jackson-core-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.1\jackson-annotations-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.1\jackson-databind-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.1\jackson-datatype-jdk8-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.1\jackson-datatype-jsr310-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-core\1.13.6\micrometer-core-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-commons\1.13.6\micrometer-commons-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-observation\1.13.6\micrometer-observation-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.2\HdrHistogram-2.2.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport\4.1.115.Final\netty-transport-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-common\4.1.115.Final\netty-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-buffer\4.1.115.Final\netty-buffer-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver\4.1.115.Final\netty-resolver-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-haproxy\4.1.115.Final\netty-codec-haproxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec\4.1.115.Final\netty-codec-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http2\4.1.115.Final\netty-codec-http2-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler\4.1.115.Final\netty-handler-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http\4.1.115.Final\netty-codec-http-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns\4.1.115.Final\netty-resolver-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-dns\4.1.115.Final\netty-codec-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\I01403.LIWEI\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler-proxy\4.1.115.Final\netty-handler-proxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-socks\4.1.115.Final\netty-codec-socks-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.115.Final\netty-transport-classes-epoll-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.115.Final\netty-transport-classes-kqueue-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.115.Final\netty-resolver-dns-classes-macos-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-classes\2.0.69.Final\netty-tcnative-classes-2.0.69.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-windows-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.17.0\brotli4j-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\service\1.17.0\service-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.17.0\native-windows-x86_64-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\I01403.LIWEI\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\I01403.LIWEI\.m2\repository\de\siegmar\fastcsv\3.4.0\fastcsv-3.4.0.jar;C:\Users\I01403.LIWEI\.m2\repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\classgraph\classgraph\4.8.179\classgraph-4.8.179.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ID"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+    <property name="sun.java.command" value="C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire5469692704148587776\surefirebooter-20251118171849062_3.jar C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire5469692704148587776 2025-11-18T17-18-48_897-jvmRun1 surefire-20251118171849062_1tmp surefire_0-20251118171849062_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="examples.**.*Runner,examples.**.*Suites"/>
+    <property name="surefire.test.class.path" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\test-classes;C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main\target\classes;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-junit5\1.5.1\karate-junit5-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\karatelabs\karate-core\1.5.1\karate-core-1.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\I01403.LIWEI\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\I01403.LIWEI\.m2\repository\com\linecorp\armeria\armeria\1.31.3\armeria-1.31.3.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.1\jackson-core-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.1\jackson-annotations-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.1\jackson-databind-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.1\jackson-datatype-jdk8-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.1\jackson-datatype-jsr310-2.18.1.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-core\1.13.6\micrometer-core-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-commons\1.13.6\micrometer-commons-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\micrometer\micrometer-observation\1.13.6\micrometer-observation-1.13.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.2\HdrHistogram-2.2.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport\4.1.115.Final\netty-transport-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-common\4.1.115.Final\netty-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-buffer\4.1.115.Final\netty-buffer-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver\4.1.115.Final\netty-resolver-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-haproxy\4.1.115.Final\netty-codec-haproxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec\4.1.115.Final\netty-codec-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http2\4.1.115.Final\netty-codec-http2-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler\4.1.115.Final\netty-handler-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-http\4.1.115.Final\netty-codec-http-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns\4.1.115.Final\netty-resolver-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-dns\4.1.115.Final\netty-codec-dns-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\I01403.LIWEI\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-handler-proxy\4.1.115.Final\netty-handler-proxy-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-codec-socks\4.1.115.Final\netty-codec-socks-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.115.Final\netty-transport-native-unix-common-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.115.Final\netty-transport-classes-epoll-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-epoll\4.1.115.Final\netty-transport-native-epoll-4.1.115.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.115.Final\netty-transport-classes-kqueue-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.115.Final\netty-resolver-dns-classes-macos-4.1.115.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.115.Final\netty-transport-native-kqueue-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.115.Final\netty-resolver-dns-native-macos-4.1.115.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-classes\2.0.69.Final\netty-tcnative-classes-2.0.69.Final.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-linux-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-osx-aarch_64.jar;C:\Users\I01403.LIWEI\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.69.Final\netty-tcnative-boringssl-static-2.0.69.Final-windows-x86_64.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.17.0\brotli4j-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\service\1.17.0\service-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.17.0\native-windows-x86_64-1.17.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\I01403.LIWEI\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\I01403.LIWEI\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\I01403.LIWEI\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\I01403.LIWEI\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\I01403.LIWEI\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\I01403.LIWEI\.m2\repository\de\siegmar\fastcsv\3.4.0\fastcsv-3.4.0.jar;C:\Users\I01403.LIWEI\.m2\repository\info\picocli\picocli\4.7.6\picocli-4.7.6.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\classgraph\classgraph\4.8.179\classgraph-4.8.179.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\I01403.LIWEI\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\I01403.LIWEI\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\I01403.LIWEI"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\I01403.LIWEI\AppData\Local\Temp\surefire5469692704148587776\surefirebooter-20251118171849062_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12-54"/>
+    <property name="user.name" value="I01403.LIWEI"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\I01403.LIWEI\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\I01403~1.LIW\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="C:\Users\I01403.LIWEI\Downloads\karate-template-main\karate-template-main"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Users\I01403.LIWEI\Downloads\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Users\I01403.LIWEI\AppData\Local\Microsoft\WindowsApps;C:\Users\I01403.LIWEI\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\I01403.LIWEI\AppData\Roaming\npm;C:\Users\I01403.LIWEI\AppData\Local\Programs\Git\cmd;c:\Users\I01403.LIWEI\.vscode\extensions\vscjava.vscode-java-debug-0.58.3\bundled\scripts\noConfigScripts;c:\Users\I01403.LIWEI\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="24.0.2+12-54"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="[1:29] Add bookmark with complete data" classname="examples/bookmarks/bookmark-api" time="0.552">
+    <system-out><![CDATA[17:19:08.700 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:19:08.711 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:08.715 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:08.716 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:08.716 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:08.752 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk1a734cfa5c","email":"bookmarkuser1a734cfa5c@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:08.939 [main] DEBUG com.intuit.karate - response time in milliseconds: 187
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:09 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-CdltzA77yt5KIYrDkEZiH3w9xOo"
+{"user":{"id":1511,"username":"bk1a734cfa5c","email":"bookmarkuser1a734cfa5c@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:08.945 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk1a734cfa5c","password":"bookmarkpass123"}
+
+17:19:09.107 [main] DEBUG com.intuit.karate - response time in milliseconds: 162
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:09 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-CdltzA77yt5KIYrDkEZiH3w9xOo"
+{"user":{"id":1511,"username":"bk1a734cfa5c","email":"bookmarkuser1a734cfa5c@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:09.116 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 313
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/TEST.2025.123456","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","user_id":1511}
+
+17:19:09.252 [main] DEBUG com.intuit.karate - response time in milliseconds: 135
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:09 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[2:40] Get user bookmarks" classname="examples/bookmarks/bookmark-api" time="0.684">
+    <system-out><![CDATA[17:19:09.260 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:09.263 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:09.264 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:09.264 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:09.268 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk415946bb12","email":"bookmarkuser415946bb12@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:09.507 [main] DEBUG com.intuit.karate - response time in milliseconds: 239
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:09 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-SnPEbDLzZW0J+adrnzv6ywp2Pdk"
+{"user":{"id":1512,"username":"bk415946bb12","email":"bookmarkuser415946bb12@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:09.509 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk415946bb12","password":"bookmarkpass123"}
+
+17:19:09.750 [main] DEBUG com.intuit.karate - response time in milliseconds: 241
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:09 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-SnPEbDLzZW0J+adrnzv6ywp2Pdk"
+{"user":{"id":1512,"username":"bk415946bb12","email":"bookmarkuser415946bb12@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:09.753 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 313
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/TEST.2025.123456","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","user_id":1512}
+
+17:19:09.844 [main] DEBUG com.intuit.karate - response time in milliseconds: 91
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:10 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:09.846 [main] DEBUG com.intuit.karate - request:
+4 > GET http://liweischolar.my.id:80/api/bookmarks?user_id=1512
+4 > Content-Type: application/json
+4 > Accept: application/json
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+17:19:09.938 [main] DEBUG com.intuit.karate - response time in milliseconds: 92
+4 < 200
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:19:10 GMT
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"175-Ynf8svj14KIE5aIAFPyB5mQIM4Q"
+4 < Content-Type: application/json;charset=utf-8
+4 < Content-Length: 373
+{"bookmarks":[{"id":767,"user_id":1512,"doi":"10.1109/TEST.2025.123456","title":"Test Article for Karate Testing","html_url":"https://ieeexplore.ieee.org/document/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","created_at":"2025-11-18T10:19:10.057Z"}]}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[3:61] Remove bookmark by DOI" classname="examples/bookmarks/bookmark-api" time="0.979">
+    <system-out><![CDATA[17:19:09.948 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:09.952 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:09.952 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:09.952 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:09.957 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkd6185aa12f","email":"bookmarkuserd6185aa12f@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:10.171 [main] DEBUG com.intuit.karate - response time in milliseconds: 213
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:10 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-MktKmTcKuxD7drJmzpAgtrVwfBI"
+{"user":{"id":1513,"username":"bkd6185aa12f","email":"bookmarkuserd6185aa12f@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:10.174 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkd6185aa12f","password":"bookmarkpass123"}
+
+17:19:10.600 [main] DEBUG com.intuit.karate - response time in milliseconds: 426
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:10 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-MktKmTcKuxD7drJmzpAgtrVwfBI"
+{"user":{"id":1513,"username":"bkd6185aa12f","email":"bookmarkuserd6185aa12f@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:10.602 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 313
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/TEST.2025.123456","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","user_id":1513}
+
+17:19:10.799 [main] DEBUG com.intuit.karate - response time in milliseconds: 197
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:11 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:10.802 [main] DEBUG com.intuit.karate - request:
+4 > DELETE http://liweischolar.my.id:80/api/bookmark/10.1109%252FTEST.2025.123456?user_id=1513
+4 > Content-Type: application/json
+4 > Accept: application/json
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+17:19:10.924 [main] DEBUG com.intuit.karate - response time in milliseconds: 121
+4 < 200
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:19:11 GMT
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+4 < Content-Type: application/json;charset=utf-8
+4 < Content-Length: 16
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[4:80] Add bookmark validation - missing user_id" classname="examples/bookmarks/bookmark-api" time="0.52">
+    <system-out><![CDATA[17:19:10.931 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:10.933 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:10.933 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:10.934 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:10.938 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk88e57f2bda","email":"bookmarkuser88e57f2bda@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:11.168 [main] DEBUG com.intuit.karate - response time in milliseconds: 230
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:11 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-MN2L5q6mOVYYWUMlOAyzn+iNhlk"
+{"user":{"id":1514,"username":"bk88e57f2bda","email":"bookmarkuser88e57f2bda@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:11.170 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk88e57f2bda","password":"bookmarkpass123"}
+
+17:19:11.344 [main] DEBUG com.intuit.karate - response time in milliseconds: 174
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:11 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-MN2L5q6mOVYYWUMlOAyzn+iNhlk"
+{"user":{"id":1514,"username":"bk88e57f2bda","email":"bookmarkuser88e57f2bda@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:11.346 [main] WARN  com.intuit.karate - remove failed: null
+17:19:11.348 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 298
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/TEST.2025.123456","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes."}
+
+17:19:11.448 [main] DEBUG com.intuit.karate - response time in milliseconds: 100
+3 < 400
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:11 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 36
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"24-w81FbEMC5Z6bpWaMswRoDIXb76I"
+{"error":"Missing required fields."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[5:91] Add bookmark validation - missing title and DOI" classname="examples/bookmarks/bookmark-api" time="0.579">
+    <system-out><![CDATA[17:19:11.455 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:11.458 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:11.458 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:11.458 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:11.462 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk589086f8c7","email":"bookmarkuser589086f8c7@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:11.640 [main] DEBUG com.intuit.karate - response time in milliseconds: 178
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:11 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-c1E6XfXt+06KG6g+IoXC0rsFHcI"
+{"user":{"id":1515,"username":"bk589086f8c7","email":"bookmarkuser589086f8c7@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:11.642 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk589086f8c7","password":"bookmarkpass123"}
+
+17:19:11.886 [main] DEBUG com.intuit.karate - response time in milliseconds: 244
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:12 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-c1E6XfXt+06KG6g+IoXC0rsFHcI"
+{"user":{"id":1515,"username":"bk589086f8c7","email":"bookmarkuser589086f8c7@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:11.889 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 51
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1515,"html_url":"https:\/\/example.com"}
+
+17:19:12.030 [main] DEBUG com.intuit.karate - response time in milliseconds: 141
+3 < 400
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:12 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 36
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"24-w81FbEMC5Z6bpWaMswRoDIXb76I"
+{"error":"Missing required fields."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[6:105] Add bookmark validation - missing html_url" classname="examples/bookmarks/bookmark-api" time="0.716">
+    <system-out><![CDATA[17:19:12.037 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:12.041 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:12.041 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:12.042 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:12.045 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk5c296f0a8b","email":"bookmarkuser5c296f0a8b@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:12.419 [main] DEBUG com.intuit.karate - response time in milliseconds: 373
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:12 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-OjdIiD1dcx65USwJZ1qtzP+kQ84"
+{"user":{"id":1516,"username":"bk5c296f0a8b","email":"bookmarkuser5c296f0a8b@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:12.422 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk5c296f0a8b","password":"bookmarkpass123"}
+
+17:19:12.687 [main] DEBUG com.intuit.karate - response time in milliseconds: 264
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:12 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-OjdIiD1dcx65USwJZ1qtzP+kQ84"
+{"user":{"id":1516,"username":"bk5c296f0a8b","email":"bookmarkuser5c296f0a8b@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:12.689 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 65
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1516,"title":"Test Article","doi":"10.1109\/TEST.123"}
+
+17:19:12.750 [main] DEBUG com.intuit.karate - response time in milliseconds: 60
+3 < 400
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:12 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 36
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"24-w81FbEMC5Z6bpWaMswRoDIXb76I"
+{"error":"Missing required fields."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[7:120] Add bookmark with DOI but no title" classname="examples/bookmarks/bookmark-api" time="0.403">
+    <system-out><![CDATA[17:19:12.757 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:12.760 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:12.760 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:12.760 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:12.764 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkd37384b417","email":"bookmarkuserd37384b417@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:12.902 [main] DEBUG com.intuit.karate - response time in milliseconds: 138
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:13 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-YsHKTW26NuZi+0dPZ9CRfj7+FzU"
+{"user":{"id":1517,"username":"bkd37384b417","email":"bookmarkuserd37384b417@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:12.905 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkd37384b417","password":"bookmarkpass123"}
+
+17:19:13.070 [main] DEBUG com.intuit.karate - response time in milliseconds: 163
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:13 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-YsHKTW26NuZi+0dPZ9CRfj7+FzU"
+{"user":{"id":1517,"username":"bkd37384b417","email":"bookmarkuserd37384b417@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:13.073 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 77
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1517,"doi":"10.1109\/TEST.123","html_url":"https:\/\/example.com"}
+
+17:19:13.157 [main] DEBUG com.intuit.karate - response time in milliseconds: 83
+3 < 500
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:13 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 35
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"23-GuifoRaJBkdYnxV2WkAu0ruyLJo"
+{"error":"Failed to add bookmark."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[8:135] Add bookmark with title but no DOI" classname="examples/bookmarks/bookmark-api" time="0.982">
+    <system-out><![CDATA[17:19:13.163 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:13.166 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:13.166 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:13.166 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:13.171 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkf8c57df24e","email":"bookmarkuserf8c57df24e@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:13.415 [main] DEBUG com.intuit.karate - response time in milliseconds: 243
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:13 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-uN4/FsBKNJ5CPU1Lfh3ixrHgF+4"
+{"user":{"id":1518,"username":"bkf8c57df24e","email":"bookmarkuserf8c57df24e@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:13.417 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkf8c57df24e","password":"bookmarkpass123"}
+
+17:19:13.571 [main] DEBUG com.intuit.karate - response time in milliseconds: 152
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:13 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-uN4/FsBKNJ5CPU1Lfh3ixrHgF+4"
+{"user":{"id":1518,"username":"bkf8c57df24e","email":"bookmarkuserf8c57df24e@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:13.573 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 86
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1518,"title":"Test Article Without DOI","html_url":"https:\/\/example.com"}
+
+17:19:14.142 [main] DEBUG com.intuit.karate - response time in milliseconds: 569
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:14 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[9:150] Get bookmarks with missing user_id" classname="examples/bookmarks/bookmark-api" time="0.465">
+    <system-out><![CDATA[17:19:14.148 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:14.150 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:14.150 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:14.150 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:14.155 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk3f90394215","email":"bookmarkuser3f90394215@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:14.339 [main] DEBUG com.intuit.karate - response time in milliseconds: 183
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:14 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-o1MsO94hbMVIb0I1qew7myqgLjc"
+{"user":{"id":1519,"username":"bk3f90394215","email":"bookmarkuser3f90394215@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:14.341 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk3f90394215","password":"bookmarkpass123"}
+
+17:19:14.529 [main] DEBUG com.intuit.karate - response time in milliseconds: 188
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:14 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-o1MsO94hbMVIb0I1qew7myqgLjc"
+{"user":{"id":1519,"username":"bk3f90394215","email":"bookmarkuser3f90394215@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:14.530 [main] DEBUG com.intuit.karate - request:
+3 > GET http://liweischolar.my.id:80/api/bookmarks
+3 > Content-Type: application/json
+3 > Accept: application/json
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+
+
+17:19:14.610 [main] DEBUG com.intuit.karate - response time in milliseconds: 79
+3 < 400
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:14 GMT
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"1c-ciaQFQT/C3zO9ZxHb+6SRjGFp6M"
+3 < Content-Type: application/json;charset=utf-8
+3 < Content-Length: 28
+{"error":"Missing user_id."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[10:157] Get bookmarks with invalid user_id" classname="examples/bookmarks/bookmark-api" time="0.594">
+    <system-out><![CDATA[17:19:14.615 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:14.619 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:14.619 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:14.619 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:14.625 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bke0cf100846","email":"bookmarkusere0cf100846@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:14.785 [main] DEBUG com.intuit.karate - response time in milliseconds: 160
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:15 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-kVoMjP9znKVH9vpwk6enMFDNy2Y"
+{"user":{"id":1520,"username":"bke0cf100846","email":"bookmarkusere0cf100846@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:14.788 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bke0cf100846","password":"bookmarkpass123"}
+
+17:19:15.107 [main] DEBUG com.intuit.karate - response time in milliseconds: 319
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:15 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-kVoMjP9znKVH9vpwk6enMFDNy2Y"
+{"user":{"id":1520,"username":"bke0cf100846","email":"bookmarkusere0cf100846@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:15.109 [main] DEBUG com.intuit.karate - request:
+3 > GET http://liweischolar.my.id:80/api/bookmarks?user_id=99999
+3 > Content-Type: application/json
+3 > Accept: application/json
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+
+
+17:19:15.204 [main] DEBUG com.intuit.karate - response time in milliseconds: 95
+3 < 200
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:15 GMT
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-PeVGWGYCZPnbAbcvK/O6anD+WIM"
+3 < Content-Type: application/json;charset=utf-8
+3 < Content-Length: 16
+{"bookmarks":[]}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[11:165] Remove bookmark with missing user_id" classname="examples/bookmarks/bookmark-api" time="0.459">
+    <system-out><![CDATA[17:19:15.212 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:15.215 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:15.215 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:15.215 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:15.221 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk617c7b3c52","email":"bookmarkuser617c7b3c52@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:15.377 [main] DEBUG com.intuit.karate - response time in milliseconds: 155
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:15 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-bqB20vbDO/rif+q9wMiB8G4K2cM"
+{"user":{"id":1521,"username":"bk617c7b3c52","email":"bookmarkuser617c7b3c52@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:15.378 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk617c7b3c52","password":"bookmarkpass123"}
+
+17:19:15.565 [main] DEBUG com.intuit.karate - response time in milliseconds: 185
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:15 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-bqB20vbDO/rif+q9wMiB8G4K2cM"
+{"user":{"id":1521,"username":"bk617c7b3c52","email":"bookmarkuser617c7b3c52@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:15.568 [main] DEBUG com.intuit.karate - request:
+3 > DELETE http://liweischolar.my.id:80/api/bookmark/test-doi
+3 > Content-Type: application/json
+3 > Accept: application/json
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+
+
+17:19:15.667 [main] DEBUG com.intuit.karate - response time in milliseconds: 98
+3 < 400
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:15 GMT
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"24-w81FbEMC5Z6bpWaMswRoDIXb76I"
+3 < Content-Type: application/json;charset=utf-8
+3 < Content-Length: 36
+{"error":"Missing required fields."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[12:172] Remove bookmark with empty DOI" classname="examples/bookmarks/bookmark-api" time="0.417">
+    <system-out><![CDATA[17:19:15.675 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:15.678 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:15.679 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:15.679 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:15.684 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkbfa3f724e7","email":"bookmarkuserbfa3f724e7@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:15.844 [main] DEBUG com.intuit.karate - response time in milliseconds: 160
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:16 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-cHsi0Gk2RGctK1qkN5smOUpQP5I"
+{"user":{"id":1522,"username":"bkbfa3f724e7","email":"bookmarkuserbfa3f724e7@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:15.846 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkbfa3f724e7","password":"bookmarkpass123"}
+
+17:19:15.988 [main] DEBUG com.intuit.karate - response time in milliseconds: 141
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:16 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-cHsi0Gk2RGctK1qkN5smOUpQP5I"
+{"user":{"id":1522,"username":"bkbfa3f724e7","email":"bookmarkuserbfa3f724e7@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:15.991 [main] DEBUG com.intuit.karate - request:
+3 > DELETE http://liweischolar.my.id:80/api/bookmark?user_id=1522
+3 > Content-Type: application/json
+3 > Accept: application/json
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+
+
+17:19:16.089 [main] DEBUG com.intuit.karate - response time in milliseconds: 97
+3 < 404
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:16 GMT
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < Content-Security-Policy: default-src 'none'
+3 < X-Content-Type-Options: nosniff
+3 < Content-Type: text/html;charset=utf-8
+3 < Transfer-Encoding: chunked
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot DELETE /api/bookmark</pre>
+</body>
+</html>
+
+
+]]></system-out>
+  </testcase>
+  <testcase name="[13:180] Remove non-existent bookmark" classname="examples/bookmarks/bookmark-api" time="0.564">
+    <system-out><![CDATA[17:19:16.096 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:16.099 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:16.100 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:16.100 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:16.106 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk9c5ee5b28e","email":"bookmarkuser9c5ee5b28e@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:16.362 [main] DEBUG com.intuit.karate - response time in milliseconds: 256
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:16 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-T/iI4Yr6uFGBYSsLvX9qUYiSPAU"
+{"user":{"id":1523,"username":"bk9c5ee5b28e","email":"bookmarkuser9c5ee5b28e@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:16.364 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk9c5ee5b28e","password":"bookmarkpass123"}
+
+17:19:16.572 [main] DEBUG com.intuit.karate - response time in milliseconds: 208
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:16 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-T/iI4Yr6uFGBYSsLvX9qUYiSPAU"
+{"user":{"id":1523,"username":"bk9c5ee5b28e","email":"bookmarkuser9c5ee5b28e@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:16.575 [main] DEBUG com.intuit.karate - request:
+3 > DELETE http://liweischolar.my.id:80/api/bookmark/non-existent-doi?user_id=1523
+3 > Content-Type: application/json
+3 > Accept: application/json
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+
+
+17:19:16.655 [main] DEBUG com.intuit.karate - response time in milliseconds: 79
+3 < 404
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:16 GMT
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"1f-TZ1vHxhT9kXduBImKkRTxx72qCQ"
+3 < Content-Type: application/json;charset=utf-8
+3 < Content-Length: 31
+{"error":"Bookmark not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[14:188] Add bookmark with null values" classname="examples/bookmarks/bookmark-api" time="0.479">
+    <system-out><![CDATA[17:19:16.662 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:16.666 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:16.666 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:16.666 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:16.672 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk38683c16fb","email":"bookmarkuser38683c16fb@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:16.874 [main] DEBUG com.intuit.karate - response time in milliseconds: 202
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:17 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-6bq7j+4WTZWNLXC5U4ca6dEcNgc"
+{"user":{"id":1524,"username":"bk38683c16fb","email":"bookmarkuser38683c16fb@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:16.876 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk38683c16fb","password":"bookmarkpass123"}
+
+17:19:17.030 [main] DEBUG com.intuit.karate - response time in milliseconds: 154
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:17 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-6bq7j+4WTZWNLXC5U4ca6dEcNgc"
+{"user":{"id":1524,"username":"bk38683c16fb","email":"bookmarkuser38683c16fb@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:17.033 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 141
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1524,"doi":null,"title":"Test Article","html_url":"https:\/\/example.com","authors":null,"publication_title":null,"abstract":null}
+
+17:19:17.138 [main] DEBUG com.intuit.karate - response time in milliseconds: 105
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:17 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[15:207] Add bookmark with empty strings" classname="examples/bookmarks/bookmark-api" time="0.379">
+    <system-out><![CDATA[17:19:17.143 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:17.145 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:17.145 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:17.145 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:17.150 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk6090e72b99","email":"bookmarkuser6090e72b99@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:17.301 [main] DEBUG com.intuit.karate - response time in milliseconds: 151
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:17 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-y7VzkGwPm+HIk3zAumlY7axA/E0"
+{"user":{"id":1525,"username":"bk6090e72b99","email":"bookmarkuser6090e72b99@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:17.305 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk6090e72b99","password":"bookmarkpass123"}
+
+17:19:17.438 [main] DEBUG com.intuit.karate - response time in milliseconds: 133
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:17 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-y7VzkGwPm+HIk3zAumlY7axA/E0"
+{"user":{"id":1525,"username":"bk6090e72b99","email":"bookmarkuser6090e72b99@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:17.441 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 133
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1525,"doi":"","title":"Test Article","html_url":"https:\/\/example.com","authors":"","publication_title":"","abstract":""}
+
+17:19:17.518 [main] DEBUG com.intuit.karate - response time in milliseconds: 77
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:17 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[16:226] Add bookmark with very long data" classname="examples/bookmarks/bookmark-api" time="0.567">
+    <system-out><![CDATA[17:19:17.526 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:17.529 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:17.530 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:17.530 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:17.533 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkcf87085481","email":"bookmarkusercf87085481@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:17.751 [main] DEBUG com.intuit.karate - response time in milliseconds: 218
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:17 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-6FtzfjavzQdRqSSUR6XLdmSgQe4"
+{"user":{"id":1526,"username":"bkcf87085481","email":"bookmarkusercf87085481@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:17.754 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkcf87085481","password":"bookmarkpass123"}
+
+17:19:17.922 [main] DEBUG com.intuit.karate - response time in milliseconds: 167
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:18 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-6FtzfjavzQdRqSSUR6XLdmSgQe4"
+{"user":{"id":1526,"username":"bkcf87085481","email":"bookmarkusercf87085481@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:17.929 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 7871
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1526,"doi":"10.1109\/LONG.2025.123456","title":"Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title Very Long Title ","html_url":"https:\/\/example.com","authors":"[{\"full_name\": \"Very Long Author Name That Exceeds Normal Limits\"}]","publication_title":"Very Long Publication Title That Exceeds Normal Limits","abstract":"This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. This is a very long abstract. "}
+
+17:19:18.092 [main] DEBUG com.intuit.karate - response time in milliseconds: 162
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:18 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[17:248] Add bookmark with special characters in title" classname="examples/bookmarks/bookmark-api" time="0.44">
+    <system-out><![CDATA[17:19:18.097 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:18.099 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:18.100 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:18.100 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:18.105 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkb5208a08dd","email":"bookmarkuserb5208a08dd@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:18.255 [main] DEBUG com.intuit.karate - response time in milliseconds: 150
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:18 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-OnW0JnBBmS+oKizeAObMMbHUsSc"
+{"user":{"id":1527,"username":"bkb5208a08dd","email":"bookmarkuserb5208a08dd@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:18.257 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkb5208a08dd","password":"bookmarkpass123"}
+
+17:19:18.460 [main] DEBUG com.intuit.karate - response time in milliseconds: 202
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:18 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-OnW0JnBBmS+oKizeAObMMbHUsSc"
+{"user":{"id":1527,"username":"bkb5208a08dd","email":"bookmarkuserb5208a08dd@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:18.463 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 272
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1527,"doi":"10.1109\/SPECIAL.123","title":"Special Chars: @#$%^&*()_+{}|:<>?[]\\;',.\/","html_url":"https:\/\/example.com","authors":"[{\"full_name\": \"Author @#$%\"}]","publication_title":"Publication @#$%","abstract":"Abstract with special chars: @#$%^&*()"}
+
+17:19:18.534 [main] DEBUG com.intuit.karate - response time in milliseconds: 71
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:18 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[18:267] Add bookmark with unicode characters" classname="examples/bookmarks/bookmark-api" time="0.702">
+    <system-out><![CDATA[17:19:18.542 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:18.545 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:18.545 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:18.545 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:18.561 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk2ea2523188","email":"bookmarkuser2ea2523188@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:18.767 [main] DEBUG com.intuit.karate - response time in milliseconds: 204
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:18 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-23GMMoyG6deum45qZsyC9AJRASM"
+{"user":{"id":1528,"username":"bk2ea2523188","email":"bookmarkuser2ea2523188@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:18.775 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk2ea2523188","password":"bookmarkpass123"}
+
+17:19:18.930 [main] DEBUG com.intuit.karate - response time in milliseconds: 155
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:19 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-23GMMoyG6deum45qZsyC9AJRASM"
+{"user":{"id":1528,"username":"bk2ea2523188","email":"bookmarkuser2ea2523188@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:18.937 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 302
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1528,"doi":"10.1109\/UNICODE.123","title":"Unicode Title: 测试标题 日本語タイトル العنوان","html_url":"https:\/\/example.com","authors":"[{\"full_name\": \"李伟\"}]","publication_title":"IEEE 国际期刊","abstract":"摘要内容 アブストラクト المعنوان"}
+
+17:19:19.238 [main] DEBUG com.intuit.karate - response time in milliseconds: 300
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:19 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[19:286] Add bookmark with XSS attempt in title" classname="examples/bookmarks/bookmark-api" time="0.499">
+    <system-out><![CDATA[17:19:19.265 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:19.280 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:19.280 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:19.280 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:19.286 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk7306c5c684","email":"bookmarkuser7306c5c684@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:19.471 [main] DEBUG com.intuit.karate - response time in milliseconds: 185
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:19 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-/FehbZrcLkBW27xRov+gMlx5GDI"
+{"user":{"id":1529,"username":"bk7306c5c684","email":"bookmarkuser7306c5c684@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:19.476 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk7306c5c684","password":"bookmarkpass123"}
+
+17:19:19.648 [main] DEBUG com.intuit.karate - response time in milliseconds: 172
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:19 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-/FehbZrcLkBW27xRov+gMlx5GDI"
+{"user":{"id":1529,"username":"bk7306c5c684","email":"bookmarkuser7306c5c684@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:19.650 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 280
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1529,"doi":"10.1109\/XSS.123","title":"<script>alert('xss')<\/script>","html_url":"https:\/\/example.com","authors":"[{\"full_name\": \"<script>alert('xss')<\/script>\"}]","publication_title":"<script>alert('xss')<\/script>","abstract":"<script>alert('xss')<\/script>"}
+
+17:19:19.748 [main] DEBUG com.intuit.karate - response time in milliseconds: 98
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:19 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[20:306] Add bookmark with SQL injection attempt" classname="examples/bookmarks/bookmark-api" time="0.461">
+    <system-out><![CDATA[17:19:19.755 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:19.758 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:19.759 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:19.759 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:19.764 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkfc2b94fb15","email":"bookmarkuserfc2b94fb15@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:19.901 [main] DEBUG com.intuit.karate - response time in milliseconds: 136
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:20 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-6O6wpHu9KxoLKyESmjTMMVYDThI"
+{"user":{"id":1530,"username":"bkfc2b94fb15","email":"bookmarkuserfc2b94fb15@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:19.905 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkfc2b94fb15","password":"bookmarkpass123"}
+
+17:19:20.135 [main] DEBUG com.intuit.karate - response time in milliseconds: 228
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:20 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-6O6wpHu9KxoLKyESmjTMMVYDThI"
+{"user":{"id":1530,"username":"bkfc2b94fb15","email":"bookmarkuserfc2b94fb15@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:20.137 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 256
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1530,"doi":"10.1109\/SQL.123","title":"'; DROP TABLE bookmarks; --","html_url":"https:\/\/example.com","authors":"'; DROP TABLE users; --","publication_title":"'; SELECT * FROM users; --","abstract":"'; UPDATE users SET password = 'hacked'; --"}
+
+17:19:20.213 [main] DEBUG com.intuit.karate - response time in milliseconds: 76
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:20 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[21:326] Add bookmark with invalid user_id type" classname="examples/bookmarks/bookmark-api" time="0.473">
+    <system-out><![CDATA[17:19:20.223 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:20.227 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:20.227 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:20.227 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:20.235 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk0312253b75","email":"bookmarkuser0312253b75@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:20.408 [main] DEBUG com.intuit.karate - response time in milliseconds: 173
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:20 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-CcReVVgclg3zS5twR459gLmIsU8"
+{"user":{"id":1531,"username":"bk0312253b75","email":"bookmarkuser0312253b75@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:20.409 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk0312253b75","password":"bookmarkpass123"}
+
+17:19:20.629 [main] DEBUG com.intuit.karate - response time in milliseconds: 219
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:20 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-CcReVVgclg3zS5twR459gLmIsU8"
+{"user":{"id":1531,"username":"bk0312253b75","email":"bookmarkuser0312253b75@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:20.632 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 123
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":"invalid_string","doi":"10.1109\/INVALID.123","title":"Invalid User ID Test","html_url":"https:\/\/example.com"}
+
+17:19:20.690 [main] DEBUG com.intuit.karate - response time in milliseconds: 58
+3 < 500
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:20 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 35
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"23-GuifoRaJBkdYnxV2WkAu0ruyLJo"
+{"error":"Failed to add bookmark."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[22:341] Add bookmark with very large user_id" classname="examples/bookmarks/bookmark-api" time="0.455">
+    <system-out><![CDATA[17:19:20.703 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:20.710 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:20.710 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:20.710 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:20.719 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk5bf1d94afb","email":"bookmarkuser5bf1d94afb@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:20.870 [main] DEBUG com.intuit.karate - response time in milliseconds: 151
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:21 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-PrdQDwSPib5t+pI+XMUENKAcsCo"
+{"user":{"id":1532,"username":"bk5bf1d94afb","email":"bookmarkuser5bf1d94afb@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:20.872 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk5bf1d94afb","password":"bookmarkpass123"}
+
+17:19:21.066 [main] DEBUG com.intuit.karate - response time in milliseconds: 192
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:21 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-PrdQDwSPib5t+pI+XMUENKAcsCo"
+{"user":{"id":1532,"username":"bk5bf1d94afb","email":"bookmarkuser5bf1d94afb@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:21.068 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 115
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":999999999999,"doi":"10.1109\/LARGE.123","title":"Large User ID Test","html_url":"https:\/\/example.com"}
+
+17:19:21.150 [main] DEBUG com.intuit.karate - response time in milliseconds: 81
+3 < 500
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:21 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 35
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"23-GuifoRaJBkdYnxV2WkAu0ruyLJo"
+{"error":"Failed to add bookmark."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[23:357] Remove bookmark with URL-encoded DOI" classname="examples/bookmarks/bookmark-api" time="0.54">
+    <system-out><![CDATA[17:19:21.163 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:21.169 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:21.169 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:21.169 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:21.175 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk0e3d837def","email":"bookmarkuser0e3d837def@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:21.391 [main] DEBUG com.intuit.karate - response time in milliseconds: 215
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:21 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-NyUejBef+wpvSWDHF1OACaObY5w"
+{"user":{"id":1533,"username":"bk0e3d837def","email":"bookmarkuser0e3d837def@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:21.393 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk0e3d837def","password":"bookmarkpass123"}
+
+17:19:21.553 [main] DEBUG com.intuit.karate - response time in milliseconds: 160
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:21 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-NyUejBef+wpvSWDHF1OACaObY5w"
+{"user":{"id":1533,"username":"bk0e3d837def","email":"bookmarkuser0e3d837def@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:21.556 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 125
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1533,"doi":"10.1109\/TEST.2025.123\/special@chars","title":"URL Encoding Test","html_url":"https:\/\/example.com"}
+
+17:19:21.610 [main] DEBUG com.intuit.karate - response time in milliseconds: 53
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:21 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:21.617 [main] DEBUG com.intuit.karate - request:
+4 > DELETE http://liweischolar.my.id:80/api/bookmark/10.1109%252FTEST.2025.123%252Fspecial%2540chars?user_id=1533
+4 > Content-Type: application/json
+4 > Accept: application/json
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+17:19:21.695 [main] DEBUG com.intuit.karate - response time in milliseconds: 78
+4 < 200
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:19:21 GMT
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+4 < Content-Type: application/json;charset=utf-8
+4 < Content-Length: 16
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[24:383] Remove bookmark by title when no DOI" classname="examples/bookmarks/bookmark-api" time="0.599">
+    <system-out><![CDATA[17:19:21.711 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:21.718 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:21.719 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:21.719 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:21.728 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk075a79298b","email":"bookmarkuser075a79298b@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:21.874 [main] DEBUG com.intuit.karate - response time in milliseconds: 145
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:22 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-YOGxYHgS/hkeggxtQjpPLSl0UhA"
+{"user":{"id":1534,"username":"bk075a79298b","email":"bookmarkuser075a79298b@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:21.877 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk075a79298b","password":"bookmarkpass123"}
+
+17:19:22.032 [main] DEBUG com.intuit.karate - response time in milliseconds: 155
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:22 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-YOGxYHgS/hkeggxtQjpPLSl0UhA"
+{"user":{"id":1534,"username":"bk075a79298b","email":"bookmarkuser075a79298b@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:22.037 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 82
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1534,"title":"Bookmark Without DOI","html_url":"https:\/\/example.com"}
+
+17:19:22.118 [main] DEBUG com.intuit.karate - response time in milliseconds: 81
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:22 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:22.124 [main] DEBUG com.intuit.karate - request:
+4 > DELETE http://liweischolar.my.id:80/api/bookmark/Bookmark+Without+DOI?user_id=1534
+4 > Content-Type: application/json
+4 > Accept: application/json
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+17:19:22.303 [main] DEBUG com.intuit.karate - response time in milliseconds: 179
+4 < 404
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:19:22 GMT
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"1f-TZ1vHxhT9kXduBImKkRTxx72qCQ"
+4 < Content-Type: application/json;charset=utf-8
+4 < Content-Length: 31
+{"error":"Bookmark not found."}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[25:408] Ensure user isolation for bookmarks" classname="examples/bookmarks/bookmark-api" time="1.23">
+    <system-out><![CDATA[17:19:22.310 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:22.313 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:22.314 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:22.314 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:22.321 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bka7e0a8c19c","email":"bookmarkusera7e0a8c19c@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:22.556 [main] DEBUG com.intuit.karate - response time in milliseconds: 234
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:22 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-Pdtw3GEf/It+4pCpFVz9KU6rEQE"
+{"user":{"id":1535,"username":"bka7e0a8c19c","email":"bookmarkusera7e0a8c19c@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:22.560 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bka7e0a8c19c","password":"bookmarkpass123"}
+
+17:19:22.705 [main] DEBUG com.intuit.karate - response time in milliseconds: 144
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:22 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-Pdtw3GEf/It+4pCpFVz9KU6rEQE"
+{"user":{"id":1535,"username":"bka7e0a8c19c","email":"bookmarkusera7e0a8c19c@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:22.714 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/register
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 99
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"username":"aubd9cd75f36","email":"anotheruserbd9cd75f36@example.com","password":"anotherpass123"}
+
+17:19:22.947 [main] DEBUG com.intuit.karate - response time in milliseconds: 233
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:23 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 125
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"7d-16puIIrOMwlPH7x4PD5UCCMN/eQ"
+{"user":{"id":1536,"username":"aubd9cd75f36","email":"anotheruserbd9cd75f36@example.com","role":"visitor","status":"active"}}
+
+17:19:22.951 [main] DEBUG com.intuit.karate - request:
+4 > POST http://liweischolar.my.id:80/api/bookmark
+4 > Content-Type: application/json; charset=UTF-8
+4 > Accept: application/json
+4 > Content-Length: 306
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/USER1.123","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","user_id":1535}
+
+17:19:23.022 [main] DEBUG com.intuit.karate - response time in milliseconds: 70
+4 < 201
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:19:23 GMT
+4 < Content-Type: application/json; charset=utf-8
+4 < Content-Length: 16
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:23.025 [main] DEBUG com.intuit.karate - request:
+5 > POST http://liweischolar.my.id:80/api/bookmark
+5 > Content-Type: application/json; charset=UTF-8
+5 > Accept: application/json
+5 > Content-Length: 306
+5 > Host: liweischolar.my.id:80
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+5 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/USER2.123","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","user_id":1536}
+
+17:19:23.088 [main] DEBUG com.intuit.karate - response time in milliseconds: 61
+5 < 201
+5 < Server: nginx/1.24.0 (Ubuntu)
+5 < Date: Tue, 18 Nov 2025 10:19:23 GMT
+5 < Content-Type: application/json; charset=utf-8
+5 < Content-Length: 16
+5 < Connection: keep-alive
+5 < X-Powered-By: Express
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+5 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+5 < Access-Control-Allow-Credentials: true
+5 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:23.090 [main] DEBUG com.intuit.karate - request:
+6 > GET http://liweischolar.my.id:80/api/bookmarks?user_id=1535
+6 > Content-Type: application/json
+6 > Accept: application/json
+6 > Host: liweischolar.my.id:80
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+6 > Accept-Encoding: gzip,deflate
+
+
+17:19:23.175 [main] DEBUG com.intuit.karate - response time in milliseconds: 85
+6 < 200
+6 < Server: nginx/1.24.0 (Ubuntu)
+6 < Date: Tue, 18 Nov 2025 10:19:23 GMT
+6 < Connection: keep-alive
+6 < X-Powered-By: Express
+6 < Access-Control-Allow-Origin: *
+6 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+6 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+6 < Access-Control-Allow-Credentials: true
+6 < ETag: W/"16e-L+ov4wpjhphhOUQcigDko5n2fzA"
+6 < Content-Type: application/json;charset=utf-8
+6 < Content-Length: 366
+{"bookmarks":[{"id":780,"user_id":1535,"doi":"10.1109/USER1.123","title":"Test Article for Karate Testing","html_url":"https://ieeexplore.ieee.org/document/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","created_at":"2025-11-18T10:19:23.239Z"}]}
+
+17:19:23.184 [main] DEBUG com.intuit.karate - request:
+7 > GET http://liweischolar.my.id:80/api/bookmarks?user_id=1536
+7 > Content-Type: application/json
+7 > Accept: application/json
+7 > Host: liweischolar.my.id:80
+7 > Connection: Keep-Alive
+7 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+7 > Accept-Encoding: gzip,deflate
+
+
+17:19:23.532 [main] DEBUG com.intuit.karate - response time in milliseconds: 347
+7 < 200
+7 < Server: nginx/1.24.0 (Ubuntu)
+7 < Date: Tue, 18 Nov 2025 10:19:23 GMT
+7 < Connection: keep-alive
+7 < X-Powered-By: Express
+7 < Access-Control-Allow-Origin: *
+7 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+7 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+7 < Access-Control-Allow-Credentials: true
+7 < ETag: W/"16e-QguE33hsGwcej/tEWgGQHRP89a4"
+7 < Content-Type: application/json;charset=utf-8
+7 < Content-Length: 366
+{"bookmarks":[{"id":781,"user_id":1536,"doi":"10.1109/USER2.123","title":"Test Article for Karate Testing","html_url":"https://ieeexplore.ieee.org/document/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","created_at":"2025-11-18T10:19:23.296Z"}]}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[26:462] Add bookmark performance test" classname="examples/bookmarks/bookmark-api" time="0.502">
+    <system-out><![CDATA[17:19:23.547 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:23.552 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:23.552 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:23.552 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:23.559 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bkb649c7d490","email":"bookmarkuserb649c7d490@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:23.699 [main] DEBUG com.intuit.karate - response time in milliseconds: 139
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:23 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-mUO2U0okTedCfSEnk2e109V5d1o"
+{"user":{"id":1537,"username":"bkb649c7d490","email":"bookmarkuserb649c7d490@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:23.703 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bkb649c7d490","password":"bookmarkpass123"}
+
+17:19:23.942 [main] DEBUG com.intuit.karate - response time in milliseconds: 238
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:24 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-mUO2U0okTedCfSEnk2e109V5d1o"
+{"user":{"id":1537,"username":"bkb649c7d490","email":"bookmarkuserb649c7d490@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:23.945 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 305
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/PERF.123","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","user_id":1537}
+
+17:19:24.037 [main] DEBUG com.intuit.karate - response time in milliseconds: 92
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:24 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[27:474] Get bookmarks performance test" classname="examples/bookmarks/bookmark-api" time="0.485">
+    <system-out><![CDATA[17:19:24.050 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:24.055 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:24.055 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:24.055 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:24.060 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bka68b0fca76","email":"bookmarkusera68b0fca76@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:24.275 [main] DEBUG com.intuit.karate - response time in milliseconds: 215
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:24 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-fYMFK4lOFPDboCF9WI1jG0uAtx8"
+{"user":{"id":1538,"username":"bka68b0fca76","email":"bookmarkusera68b0fca76@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:24.277 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bka68b0fca76","password":"bookmarkpass123"}
+
+17:19:24.432 [main] DEBUG com.intuit.karate - response time in milliseconds: 155
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:24 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-fYMFK4lOFPDboCF9WI1jG0uAtx8"
+{"user":{"id":1538,"username":"bka68b0fca76","email":"bookmarkusera68b0fca76@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:24.436 [main] DEBUG com.intuit.karate - request:
+3 > GET http://liweischolar.my.id:80/api/bookmarks?user_id=1538
+3 > Content-Type: application/json
+3 > Accept: application/json
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+
+
+17:19:24.532 [main] DEBUG com.intuit.karate - response time in milliseconds: 95
+3 < 200
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:24 GMT
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-PeVGWGYCZPnbAbcvK/O6anD+WIM"
+3 < Content-Type: application/json;charset=utf-8
+3 < Content-Length: 16
+{"bookmarks":[]}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[28:482] Remove bookmark performance test" classname="examples/bookmarks/bookmark-api" time="1.023">
+    <system-out><![CDATA[17:19:24.539 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:24.540 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:24.540 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:24.540 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:24.543 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk40806074b5","email":"bookmarkuser40806074b5@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:25.126 [main] DEBUG com.intuit.karate - response time in milliseconds: 583
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:25 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-uv3OU5NRtsxEsNHhjd/NXZBDDsw"
+{"user":{"id":1539,"username":"bk40806074b5","email":"bookmarkuser40806074b5@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:25.128 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk40806074b5","password":"bookmarkpass123"}
+
+17:19:25.341 [main] DEBUG com.intuit.karate - response time in milliseconds: 213
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:25 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-uv3OU5NRtsxEsNHhjd/NXZBDDsw"
+{"user":{"id":1539,"username":"bk40806074b5","email":"bookmarkuser40806074b5@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:25.343 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 311
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"doi":"10.1109\/PERFDELETE.123","title":"Test Article for Karate Testing","html_url":"https:\/\/ieeexplore.ieee.org\/document\/test123456","authors":"[{\"full_name\": \"Test Author\"}]","publication_title":"IEEE Test Journal","abstract":"This is a test article for Karate API testing purposes.","user_id":1539}
+
+17:19:25.473 [main] DEBUG com.intuit.karate - response time in milliseconds: 130
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:25 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:25.478 [main] DEBUG com.intuit.karate - request:
+4 > DELETE http://liweischolar.my.id:80/api/bookmark/10.1109%252FPERFDELETE.123?user_id=1539
+4 > Content-Type: application/json
+4 > Accept: application/json
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+17:19:25.559 [main] DEBUG com.intuit.karate - response time in milliseconds: 81
+4 < 200
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:19:25 GMT
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+4 < Content-Type: application/json;charset=utf-8
+4 < Content-Length: 16
+{"success":true}
+
+]]></system-out>
+  </testcase>
+  <testcase name="[29:501] Complete bookmark workflow" classname="examples/bookmarks/bookmark-api" time="2.04">
+    <system-out><![CDATA[17:19:25.570 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:19:25.576 [main] INFO  com.intuit.karate - Configuration loaded for LiweiScholar application, environment: dev 
+17:19:25.576 [main] INFO  com.intuit.karate - Base URL: http://liweischolar.my.id:80 
+17:19:25.576 [main] INFO  com.intuit.karate - API Path: /api 
+17:19:25.584 [main] DEBUG com.intuit.karate - request:
+1 > POST http://liweischolar.my.id:80/api/register
+1 > Content-Type: application/json; charset=UTF-8
+1 > Accept: application/json
+1 > Content-Length: 105
+1 > Host: liweischolar.my.id:80
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+1 > Accept-Encoding: gzip,deflate
+{"username":"bk57ddbb276b","email":"bookmarkuser57ddbb276b@stu.untar.ac.id","password":"bookmarkpass123"}
+
+17:19:25.755 [main] DEBUG com.intuit.karate - response time in milliseconds: 171
+1 < 201
+1 < Server: nginx/1.24.0 (Ubuntu)
+1 < Date: Tue, 18 Nov 2025 10:19:25 GMT
+1 < Content-Type: application/json; charset=utf-8
+1 < Content-Length: 130
+1 < Connection: keep-alive
+1 < X-Powered-By: Express
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+1 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+1 < Access-Control-Allow-Credentials: true
+1 < ETag: W/"82-0aXeyx1DSGMH11IhERyENcIPcxU"
+{"user":{"id":1540,"username":"bk57ddbb276b","email":"bookmarkuser57ddbb276b@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:25.759 [main] DEBUG com.intuit.karate - request:
+2 > POST http://liweischolar.my.id:80/api/login
+2 > Content-Type: application/json; charset=UTF-8
+2 > Accept: application/json
+2 > Content-Length: 56
+2 > Host: liweischolar.my.id:80
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+2 > Accept-Encoding: gzip,deflate
+{"username":"bk57ddbb276b","password":"bookmarkpass123"}
+
+17:19:25.902 [main] DEBUG com.intuit.karate - response time in milliseconds: 142
+2 < 200
+2 < Server: nginx/1.24.0 (Ubuntu)
+2 < Date: Tue, 18 Nov 2025 10:19:26 GMT
+2 < Content-Type: application/json; charset=utf-8
+2 < Content-Length: 130
+2 < Connection: keep-alive
+2 < X-Powered-By: Express
+2 < Access-Control-Allow-Origin: *
+2 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+2 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+2 < Access-Control-Allow-Credentials: true
+2 < ETag: W/"82-0aXeyx1DSGMH11IhERyENcIPcxU"
+{"user":{"id":1540,"username":"bk57ddbb276b","email":"bookmarkuser57ddbb276b@stu.untar.ac.id","role":"visitor","status":"active"}}
+
+17:19:25.906 [main] DEBUG com.intuit.karate - request:
+3 > POST http://liweischolar.my.id:80/api/bookmark
+3 > Content-Type: application/json; charset=UTF-8
+3 > Accept: application/json
+3 > Content-Length: 387
+3 > Host: liweischolar.my.id:80
+3 > Connection: Keep-Alive
+3 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+3 > Accept-Encoding: gzip,deflate
+{"user_id":1540,"doi":"10.1109\/WORKFLOW.2025.123456","title":"Complete Workflow Test Article","html_url":"https:\/\/ieeexplore.ieee.org\/document\/workflow123456","authors":"[{\"full_name\": \"Test Author 1\"}, {\"full_name\": \"Test Author 2\"}]","publication_title":"IEEE Workflow Testing Journal","abstract":"This is a comprehensive test article for the complete bookmark workflow."}
+
+17:19:26.103 [main] DEBUG com.intuit.karate - response time in milliseconds: 195
+3 < 201
+3 < Server: nginx/1.24.0 (Ubuntu)
+3 < Date: Tue, 18 Nov 2025 10:19:26 GMT
+3 < Content-Type: application/json; charset=utf-8
+3 < Content-Length: 16
+3 < Connection: keep-alive
+3 < X-Powered-By: Express
+3 < Access-Control-Allow-Origin: *
+3 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+3 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+3 < Access-Control-Allow-Credentials: true
+3 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+{"success":true}
+
+17:19:26.107 [main] DEBUG com.intuit.karate - request:
+4 > GET http://liweischolar.my.id:80/api/bookmarks?user_id=1540
+4 > Content-Type: application/json
+4 > Accept: application/json
+4 > Host: liweischolar.my.id:80
+4 > Connection: Keep-Alive
+4 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+4 > Accept-Encoding: gzip,deflate
+
+
+17:19:26.204 [main] DEBUG com.intuit.karate - response time in milliseconds: 96
+4 < 200
+4 < Server: nginx/1.24.0 (Ubuntu)
+4 < Date: Tue, 18 Nov 2025 10:19:26 GMT
+4 < Connection: keep-alive
+4 < X-Powered-By: Express
+4 < Access-Control-Allow-Origin: *
+4 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+4 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+4 < Access-Control-Allow-Credentials: true
+4 < ETag: W/"1bf-fRJxjvWuWTqu8kfq7gg+MGKcf0Y"
+4 < Content-Type: application/json;charset=utf-8
+4 < Content-Length: 447
+{"bookmarks":[{"id":784,"user_id":1540,"doi":"10.1109/WORKFLOW.2025.123456","title":"Complete Workflow Test Article","html_url":"https://ieeexplore.ieee.org/document/workflow123456","authors":"[{\"full_name\": \"Test Author 1\"}, {\"full_name\": \"Test Author 2\"}]","publication_title":"IEEE Workflow Testing Journal","abstract":"This is a comprehensive test article for the complete bookmark workflow.","created_at":"2025-11-18T10:19:26.214Z"}]}
+
+17:19:26.209 [main] DEBUG com.intuit.karate - request:
+5 > DELETE http://liweischolar.my.id:80/api/bookmark/10.1109%252FWORKFLOW.2025.123456?user_id=1540
+5 > Content-Type: application/json
+5 > Accept: application/json
+5 > Host: liweischolar.my.id:80
+5 > Connection: Keep-Alive
+5 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+5 > Accept-Encoding: gzip,deflate
+
+
+17:19:26.311 [main] DEBUG com.intuit.karate - response time in milliseconds: 101
+5 < 200
+5 < Server: nginx/1.24.0 (Ubuntu)
+5 < Date: Tue, 18 Nov 2025 10:19:26 GMT
+5 < Connection: keep-alive
+5 < X-Powered-By: Express
+5 < Access-Control-Allow-Origin: *
+5 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+5 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+5 < Access-Control-Allow-Credentials: true
+5 < ETag: W/"10-oV4hJxRVSENxc/wX8+mA4/Pe4tA"
+5 < Content-Type: application/json;charset=utf-8
+5 < Content-Length: 16
+{"success":true}
+
+17:19:26.314 [main] DEBUG com.intuit.karate - request:
+6 > GET http://liweischolar.my.id:80/api/bookmarks?user_id=1540
+6 > Content-Type: application/json
+6 > Accept: application/json
+6 > Host: liweischolar.my.id:80
+6 > Connection: Keep-Alive
+6 > User-Agent: Apache-HttpClient/4.5.14 (Java/24.0.2)
+6 > Accept-Encoding: gzip,deflate
+
+
+17:19:26.439 [main] DEBUG com.intuit.karate - response time in milliseconds: 125
+6 < 200
+6 < Server: nginx/1.24.0 (Ubuntu)
+6 < Date: Tue, 18 Nov 2025 10:19:26 GMT
+6 < Connection: keep-alive
+6 < X-Powered-By: Express
+6 < Access-Control-Allow-Origin: *
+6 < Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+6 < Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+6 < Access-Control-Allow-Credentials: true
+6 < ETag: W/"10-PeVGWGYCZPnbAbcvK/O6anD+WIM"
+6 < Content-Type: application/json;charset=utf-8
+6 < Content-Length: 16
+{"bookmarks":[]}
+
+---------------------------------------------------------
+feature: classpath:examples/bookmarks/bookmark-api.feature
+scenarios: 29 | passed: 29 | failed:  0 | time: 17,3244
+---------------------------------------------------------
+
+Karate version: 1.5.1
+======================================================
+elapsed:  18,77 | threads:    1 | thread time: 17,32 
+features:     1 | skipped:    0 | efficiency: 0,92
+scenarios:   29 | passed:    29 | failed: 0
+======================================================
+
+HTML report: (paste into browser to view) | Karate version: 1.5.1
+file:///C:/Users/I01403.LIWEI/Downloads/karate-template-main/karate-template-main/target/karate-reports/karate-summary.html
+===================================================================
+
+]]></system-out>
+  </testcase>
+</testsuite>

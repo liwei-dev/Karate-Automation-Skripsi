@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"examples\/user\/registration[1:8]","start":1763463391780,"end":1763463391954,"title":"examples\/user\/registration[1:8] 17:56:31.780-17:56:31.954 Register new user with valid data"},{"id":2,"group":1,"content":"examples\/user\/registration[2:31]","start":1763463391966,"end":1763463392153,"title":"examples\/user\/registration[2:31] 17:56:31.966-17:56:32.153 Registration validation - all fields required"},{"id":3,"group":1,"content":"examples\/user\/registration[3:38]","start":1763463392162,"end":1763463392353,"title":"examples\/user\/registration[3:38] 17:56:32.162-17:56:32.353 Registration validation - missing username"},{"id":4,"group":1,"content":"examples\/user\/registration[4:45]","start":1763463392360,"end":1763463392445,"title":"examples\/user\/registration[4:45] 17:56:32.360-17:56:32.445 Registration validation - missing email"},{"id":5,"group":1,"content":"examples\/user\/registration[5:52]","start":1763463392453,"end":1763463392588,"title":"examples\/user\/registration[5:52] 17:56:32.453-17:56:32.588 Registration validation - missing password"},{"id":6,"group":1,"content":"examples\/user\/registration[6:60]","start":1763463392598,"end":1763463392708,"title":"examples\/user\/registration[6:60] 17:56:32.598-17:56:32.708 Registration validation - password too short"},{"id":7,"group":1,"content":"examples\/user\/registration[7:77]","start":1763463392715,"end":1763463392817,"title":"examples\/user\/registration[7:77] 17:56:32.715-17:56:32.817 Registration validation - username with uppercase letters"},{"id":8,"group":1,"content":"examples\/user\/registration[8:94]","start":1763463392825,"end":1763463392939,"title":"examples\/user\/registration[8:94] 17:56:32.825-17:56:32.939 Registration validation - username with special characters"},{"id":9,"group":1,"content":"examples\/user\/registration[9:111]","start":1763463392951,"end":1763463393084,"title":"examples\/user\/registration[9:111] 17:56:32.951-17:56:33.084 Registration validation - username with spaces"},{"id":10,"group":1,"content":"examples\/user\/registration[10:128]","start":1763463393094,"end":1763463393689,"title":"examples\/user\/registration[10:128] 17:56:33.094-17:56:33.689 Registration conflict - duplicate username"},{"id":11,"group":1,"content":"examples\/user\/registration[11:162]","start":1763463393697,"end":1763463394104,"title":"examples\/user\/registration[11:162] 17:56:33.697-17:56:34.104 Registration conflict - duplicate email"},{"id":12,"group":1,"content":"examples\/user\/registration[12:197]","start":1763463394112,"end":1763463394340,"title":"examples\/user\/registration[12:197] 17:56:34.112-17:56:34.340 Registration boundary - minimum valid password"},{"id":13,"group":1,"content":"examples\/user\/registration[13:214]","start":1763463394347,"end":1763463394535,"title":"examples\/user\/registration[13:214] 17:56:34.347-17:56:34.535 Registration boundary - single character username"},{"id":14,"group":1,"content":"examples\/user\/registration[14:232]","start":1763463394542,"end":1763463394765,"title":"examples\/user\/registration[14:232] 17:56:34.542-17:56:34.765 Registration boundary - numeric only username"},{"id":15,"group":1,"content":"examples\/user\/registration[15:249]","start":1763463394778,"end":1763463395145,"title":"examples\/user\/registration[15:249] 17:56:34.778-17:56:35.145 Registration edge case - empty strings"},{"id":16,"group":1,"content":"examples\/user\/registration[16:264]","start":1763463395158,"end":1763463395268,"title":"examples\/user\/registration[16:264] 17:56:35.158-17:56:35.268 Registration edge case - null values"},{"id":17,"group":1,"content":"examples\/user\/registration[17:279]","start":1763463395274,"end":1763463395372,"title":"examples\/user\/registration[17:279] 17:56:35.274-17:56:35.372 Registration edge case - whitespace only username"},{"id":18,"group":1,"content":"examples\/user\/registration[18:296]","start":1763463395378,"end":1763463395476,"title":"examples\/user\/registration[18:296] 17:56:35.378-17:56:35.476 Registration security - SQL injection attempt in username"},{"id":19,"group":1,"content":"examples\/user\/registration[19:313]","start":1763463395483,"end":1763463395602,"title":"examples\/user\/registration[19:313] 17:56:35.483-17:56:35.602 Registration security - XSS attempt in username"},{"id":20,"group":1,"content":"examples\/user\/registration[20:330]","start":1763463395614,"end":1763463395802,"title":"examples\/user\/registration[20:330] 17:56:35.614-17:56:35.802 Registration performance - response time check"},{"id":21,"group":1,"content":"examples\/user\/registration[21:348]","start":1763463395813,"end":1763463396031,"title":"examples\/user\/registration[21:348] 17:56:35.813-17:56:36.031 Registration comprehensive - verify user defaults"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

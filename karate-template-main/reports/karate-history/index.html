@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+  <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+  <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+  <link rel="shortcut icon" href="favicon.ico"/>
+  <title>Karate History</title>
+</head>
+<body>
+  <div id="root-container">
+    <div id="leftnav">
+      <div>
+        <div class="nav-logo">
+          <a href="https://karatelabs.io"><img src="karate-labs-logo-ring.svg" alt="Karate Labs"/></a>
+          <div class="nav-count">
+            <div id="nav-pass" class="bg-success">9</div>
+            <div id="nav-fail" class="bg-danger">3</div>
+          </div>
+        </div>
+        <div id="nav-env"><div></div></div>
+        <div id="nav-type"><div>Runs</div></div>
+        <div id="nav-date"><div>2025-11-18 06:27:45 pm</div></div>
+      </div>
+    </div>
+    <div id="content">
+      <div class="page-heading alert alert-primary">History
+        <div class="float-right">
+          <button class="btn btn-sm btn-danger mr-2" onclick="clearHistoryView()">Clear</button>
+          <button class="btn btn-sm btn-outline-secondary" onclick="resetHistoryView()">Show All</button>
+        </div>
+      </div>
+      <div class="card mb-3"><div class="card-header">Latest run: re-run commands</div><div class="card-body p-2"><table class="table table-sm table-striped mb-0"><thead><tr><th>Test Class</th><th class="num">Tests</th><th class="num">Fail</th><th class="num">Skip</th><th>Command</th></tr></thead><tbody><tr><td>examples.ExamplesTest</td><td class="num">1</td><td class="num">0</td><td class="num">1</td><td><code>mvn -q -Dtest=examples.ExamplesTest test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.ExamplesTest test')">Copy</button></td></tr><tr><td>examples.api.ApiTestRunner</td><td class="num">23</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.api.ApiTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.api.ApiTestRunner test')">Copy</button></td></tr><tr><td>examples.api.SearchApiTestRunner</td><td class="num">6</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.api.SearchApiTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.api.SearchApiTestRunner test')">Copy</button></td></tr><tr><td>examples.bookmarks.BookmarkApiTest</td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.bookmarks.BookmarkApiTest test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.bookmarks.BookmarkApiTest test')">Copy</button></td></tr><tr><td>examples.bookmarks.BookmarkApiTestRunner</td><td class="num">29</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.bookmarks.BookmarkApiTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.bookmarks.BookmarkApiTestRunner test')">Copy</button></td></tr><tr><td>examples.dblp.DblpSimpleTestRunner</td><td class="num">1</td><td class="num">0</td><td class="num">1</td><td><code>mvn -q -Dtest=examples.dblp.DblpSimpleTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.dblp.DblpSimpleTestRunner test')">Copy</button></td></tr><tr><td>examples.dblp.DblpTestRunner</td><td class="num">5</td><td class="num">0</td><td class="num">5</td><td><code>mvn -q -Dtest=examples.dblp.DblpTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.dblp.DblpTestRunner test')">Copy</button></td></tr><tr><td>examples.loginwei.LoginApiTest</td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.loginwei.LoginApiTest test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.loginwei.LoginApiTest test')">Copy</button></td></tr><tr><td>examples.loginwei.LoginApiTestRunner</td><td class="num">5</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.loginwei.LoginApiTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.loginwei.LoginApiTestRunner test')">Copy</button></td></tr><tr><td>examples.suites.ApiTestSuites</td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.suites.ApiTestSuites test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.suites.ApiTestSuites test')">Copy</button></td></tr><tr><td>examples.ui.UiTestRunner</td><td class="num">7</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.ui.UiTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.ui.UiTestRunner test')">Copy</button></td></tr><tr><td>examples.user.UserApiTest</td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.user.UserApiTest test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.user.UserApiTest test')">Copy</button></td></tr><tr><td>examples.user.UserApiTestRunner</td><td class="num">48</td><td class="num">0</td><td class="num">0</td><td><code>mvn -q -Dtest=examples.user.UserApiTestRunner test</code> <button class="btn btn-sm btn-outline-primary" onclick="copyCmd('mvn -q -Dtest=examples.user.UserApiTestRunner test')">Copy</button></td></tr></tbody></table></div></div><div class="card mb-3"><div class="card-header">Skipped tests and reasons</div><div class="card-body p-2"><table class="table table-sm table-bordered mb-0"><thead><tr><th>Test</th><th>Reason</th></tr></thead><tbody><tr><td>examples.ExamplesTest#testParallel</td><td>Use specific runner classes instead of scanning all features</td></tr><tr><td>examples.dblp.DblpSimpleTestRunner#testDblpSimplePublication</td><td>Flaky external DBLP API; enable and run on-demand</td></tr><tr><td>examples.dblp.DblpTestRunner#testAllDblpApis</td><td>Flaky external DBLP API; enable and run on-demand</td></tr><tr><td>examples.dblp.DblpTestRunner#testDblpAuthorApi</td><td>Flaky external DBLP API; enable and run on-demand</td></tr><tr><td>examples.dblp.DblpTestRunner#testDblpIntegration</td><td>Flaky external DBLP API; enable and run on-demand</td></tr><tr><td>examples.dblp.DblpTestRunner#testDblpPublicationApi</td><td>Flaky external DBLP API; enable and run on-demand</td></tr><tr><td>examples.dblp.DblpTestRunner#testDblpVenueApi</td><td>Flaky external DBLP API; enable and run on-demand</td></tr></tbody></table></div></div>
+      <div id="filter-info" class="alert alert-info py-1 px-2 d-none"></div>
+      <table class="features-table table table-sm">
+        <thead>
+<tr>
+          <th>Run</th>
+          <th class="num">Features Passed</th>
+          <th class="num">Features Failed</th>
+          <th class="num">Scenarios Passed</th>
+          <th class="num">Scenarios Failed</th>
+          <th class="num">Time (ms)</th>
+        </tr></thead>
+        <tbody>
+<tr class="passed" data-ts="1763465266000"><td><a href="run-2025-11-18_18-27-46/karate-summary.html" target="_blank">2025-11-18 06:27:45 pm</a></td><td class="num">8</td><td class="num">0</td><td class="num">118</td><td class="num">0</td><td class="num">12438</td></tr>
+<tr class="passed" data-ts="1763463722000"><td><a href="run-2025-11-18_18-02-02/karate-summary.html" target="_blank">2025-11-18 05:56:36 pm</a></td><td class="num">8</td><td class="num">0</td><td class="num">118</td><td class="num">0</td><td class="num">42141</td></tr>
+<tr class="passed" data-ts="1763463397000"><td><a href="run-2025-11-18_17-56-37/karate-summary.html" target="_blank">2025-11-18 05:56:36 pm</a></td><td class="num">8</td><td class="num">0</td><td class="num">118</td><td class="num">0</td><td class="num">42141</td></tr>
+<tr class="passed" data-ts="1763463059000"><td><a href="run-2025-11-18_17-50-59/karate-summary.html" target="_blank">2025-11-18 05:50:59 pm</a></td><td class="num">6</td><td class="num">0</td><td class="num">15</td><td class="num">0</td><td class="num">40024</td></tr>
+<tr class="passed" data-ts="1763462583000"><td><a href="run-2025-11-18_17-43-03/karate-summary.html" target="_blank">2025-11-18 05:23:00 pm</a></td><td class="num">6</td><td class="num">0</td><td class="num">60</td><td class="num">0</td><td class="num">39531</td></tr>
+<tr class="passed" data-ts="1763454052000"><td><a href="run-2025-11-18_15-20-52/karate-summary.html" target="_blank">2025-11-18 03:20:52 pm</a></td><td class="num">8</td><td class="num">0</td><td class="num">118</td><td class="num">0</td><td class="num">11902</td></tr>
+<tr class="passed" data-ts="1763452267000"><td><a href="run-2025-11-18_14-51-07/karate-summary.html" target="_blank">2025-11-18 02:51:06 pm</a></td><td class="num">4</td><td class="num">0</td><td class="num">55</td><td class="num">0</td><td class="num">8989</td></tr>
+<tr class="failed" data-ts="1763451394000"><td><a href="run-2025-11-18_14-36-34/karate-summary.html" target="_blank">2025-11-18 02:36:33 pm</a></td><td class="num">1</td><td class="num">3</td><td class="num">52</td><td class="num">3</td><td class="num">32261</td></tr>
+<tr class="failed" data-ts="1763451184000"><td><a href="run-2025-11-18_14-33-04/karate-summary.html" target="_blank">2025-11-18 02:33:03 pm</a></td><td class="num">3</td><td class="num">1</td><td class="num">54</td><td class="num">1</td><td class="num">9655</td></tr>
+<tr class="failed" data-ts="1763450599000"><td><a href="run-2025-11-18_14-23-19/karate-summary.html" target="_blank">2025-11-18 02:23:18 pm</a></td><td class="num">3</td><td class="num">1</td><td class="num">53</td><td class="num">2</td><td class="num">21842</td></tr>
+<tr class="passed" data-ts="1763447620000"><td><a href="run-2025-11-18_13-33-40/karate-summary.html" target="_blank">2025-11-18 01:33:39 pm</a></td><td class="num">4</td><td class="num">0</td><td class="num">8</td><td class="num">0</td><td class="num">1344</td></tr>
+<tr class="passed" data-ts="1763446994000"><td><a href="run-2025-11-18_13-23-14/karate-summary.html" target="_blank">2025-11-18 01:12:24 pm</a></td><td class="num">4</td><td class="num">0</td><td class="num">8</td><td class="num">0</td><td class="num">1563</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script type="text/javascript" src="res/jquery.min.js"></script>
+  <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+  <script type="text/javascript" src="res/bootstrap.min.js"></script>
+  <script type="text/javascript" src="res/karate-report.js"></script>
+  <script>
+    function copyCmd(cmd){ if(navigator.clipboard){ navigator.clipboard.writeText(cmd); } }
+    function applyFilter(){
+      var cutoff = localStorage.getItem('karateHistoryClearAfter');
+      var rows = document.querySelectorAll('tbody tr');
+      var pass=0, fail=0;
+      var anyHidden=false;
+      rows.forEach(function(r){
+        var ts = parseInt(r.getAttribute('data-ts')||'0');
+        var show = !cutoff || (ts > parseInt(cutoff));
+        r.style.display = show ? '' : 'none';
+        if(show){ if(r.classList.contains('failed')) fail++; else pass++; } else { anyHidden=true; }
+      });
+      document.getElementById('nav-pass').innerText = pass;
+      document.getElementById('nav-fail').innerText = fail;
+      var info = document.getElementById('filter-info');
+      if(anyHidden){
+        var d = new Date(parseInt(cutoff));
+        info.textContent = 'View cleared up to: ' + d.toLocaleString();
+        info.classList.remove('d-none');
+      } else { info.classList.add('d-none'); }
+    }
+    function clearHistoryView(){
+      localStorage.setItem('karateHistoryClearAfter', Date.now().toString());
+      applyFilter();
+    }
+    function resetHistoryView(){
+      localStorage.removeItem('karateHistoryClearAfter');
+      applyFilter();
+    }
+    window.addEventListener('load', applyFilter);
+  </script>
+</body>
+</html>
